@@ -1,0 +1,22 @@
+# 작업하면서 생기는 것들. 화면은 public 폴더만 올린다.
+artifact/
+out/
+shots/
+.fonts/
+tools/audio/
+.impeccable/tmp/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+__pycache__/
+*.pyc
+
+# 만드는 동안의 기록과 시험 도구는 올리지 않는다
+PRODUCT.md
+DESIGN.md
+.impeccable/
+tools/film.py
+tools/mic_test.py
+tools/mic_probe.py
+tools/make_audio.py
+tools/flow.json

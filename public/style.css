@@ -1,0 +1,199 @@
+/* 후. 화면 전체가 쌀 포대의 앞면이다. 논 초록 인쇄 면, 벼 금빛 글자, 쌀 흰색 이름, 도장 빨강은 누르는 단추에만. */
+
+@font-face { font-family: "Hoo Brush"; src: url("fonts/hoo-brush.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Hoo Bag"; src: url("fonts/hoo-bag.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Hoo Label"; font-weight: 400; src: url("fonts/hoo-label-400.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Hoo Label"; font-weight: 700; src: url("fonts/hoo-label-700.woff2") format("woff2"); font-display: swap; }
+
+:root {
+  --paddy: #0d5237;
+  --paddy-deep: #083d29;
+  --paddy-ink: #0a3a27;
+  --husk: #ecd08a;
+  --husk-soft: #d6bd7a;
+  --rice: #f6f5ec;
+  --rice-shade: #e6e4d3;
+  --stamp: #c4271d;
+  --brush: "Hoo Brush", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --bagface: "Hoo Bag", "Hoo Label", sans-serif;
+  --labelface: "Hoo Label", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --sys: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", sans-serif;
+  --out: cubic-bezier(.16, 1, .3, 1);
+  --w: 0;
+  --bar: 6rem;
+  /* 재봉 땀 한 개. 흰 실과 금빛 실이 엇갈려 박힌다 */
+  --stitch-rice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='2'%3E%3Crect width='9' height='2' fill='%23f6f5ec'/%3E%3C/svg%3E");
+  --stitch-husk: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='2'%3E%3Crect x='7' width='9' height='2' fill='%23ecd08a'/%3E%3C/svg%3E");
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paddy-deep); color-scheme: dark; scrollbar-color: var(--husk-soft) var(--paddy-deep); -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--husk); font: 400 1rem/1.6 var(--labelface); word-break: keep-all; overflow-wrap: anywhere; }
+::selection { background: var(--husk); color: var(--paddy-deep); }
+:focus-visible { outline: 3px solid var(--rice); outline-offset: 3px; border-radius: 2px; }
+button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.sys { font-family: var(--sys); }
+.sr { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 20; padding: .7rem 1rem; background: var(--rice); color: var(--paddy-ink); font-weight: 700; }
+.skip:focus { top: .75rem; }
+
+.bag { position: relative; max-width: 34rem; min-height: 100dvh; margin: 0 auto; padding: env(safe-area-inset-top) 1.25rem calc(var(--bar) + 2rem + env(safe-area-inset-bottom)); background: var(--paddy); overflow-x: hidden; overflow-x: clip; }
+
+/* 재봉선과 실밥 */
+.seam { position: relative; height: 1.75rem; color: var(--husk); }
+.seam::before { content: ""; position: absolute; left: -1.25rem; right: -1.25rem; top: .8rem; height: 2px; background: var(--stitch-rice) repeat-x; }
+.seam::after { content: ""; position: absolute; left: -1.25rem; right: -1.25rem; top: 1.15rem; height: 2px; background: var(--stitch-husk) repeat-x; }
+.tail { position: absolute; right: .2rem; top: .7rem; transform-origin: 3px 3px; transform: rotate(calc(var(--w) * 52deg)); transition: transform .16s var(--out); }
+
+.brand { display: grid; grid-template-columns: auto 1fr; align-items: end; gap: .9rem; padding-top: .35rem; }
+.mark { margin: 0; font: 400 6rem/.86 var(--brush); color: var(--rice); }
+.mark a { color: inherit; text-decoration: none; }
+.claim { margin: 0 0 .55rem; font: 400 1.75rem/1.14 var(--brush); color: var(--husk); }
+
+/* 표시사항 */
+.label { margin-top: 1.1rem; background: var(--rice); color: var(--paddy-ink); border: 2px solid var(--paddy-ink); outline: 2px solid var(--rice); }
+.label-h { margin: 0; padding: .28rem 0 .22rem; font: 400 .9rem/1.2 var(--bagface); letter-spacing: .5em; text-indent: .5em; text-align: center; border-bottom: 2px solid var(--paddy-ink); }
+.label dl { margin: 0; }
+.row { display: grid; grid-template-columns: 4.6rem 1fr; border-top: 1px solid var(--paddy-ink); }
+.row:first-child { border-top: 0; }
+.row dt { display: grid; place-items: center; padding: .3rem; background: var(--rice-shade); font: 700 .82rem/1.2 var(--labelface); border-right: 1px solid var(--paddy-ink); }
+.row dd { margin: 0; min-width: 0; font-size: .95rem; line-height: 1.35; }
+.cell { display: flex; align-items: center; min-height: 2.75rem; margin: 0; padding: .45rem .7rem; color: inherit; font-size: inherit; font-weight: 400; line-height: 1.35; }
+a.cell[href] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+/* 답한 곳: 양옆 단추로 여섯 곳의 답을 넘겨 본다 */
+.who { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem; align-items: stretch; }
+.who button { display: grid; place-items: center; min-height: 2.75rem; padding: 0; border: 0; background: var(--rice-shade); color: var(--paddy-ink); border-radius: 0; cursor: pointer; }
+.who button:first-child { border-right: 1px solid var(--paddy-ink); }
+.who button:last-child { border-left: 1px solid var(--paddy-ink); }
+.who-now { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; align-content: center; column-gap: .45rem; margin: 0; padding: .3rem .5rem; text-align: center; font-weight: 700; line-height: 1.25; }
+.who-count { font: 400 .8rem/1 var(--labelface); font-variant-numeric: tabular-nums; }
+.split { display: grid; grid-template-columns: 1fr auto; }
+.cell-btn { min-height: 2.75rem; padding: 0 .8rem; border: 0; border-left: 1px solid var(--paddy-ink); background: var(--rice-shade); color: var(--paddy-ink); font: 700 .85rem/1 var(--labelface); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; border-radius: 0; cursor: pointer; }
+.label :focus-visible { outline-color: var(--paddy-ink); outline-offset: -4px; }
+
+/* 내용물: AI의 답 */
+.grain { margin-top: 1rem; font-size: 1rem; line-height: 1.78; color: var(--husk); }
+.grain p { margin: 0 0 .95em; }
+.grain .c.gone { visibility: hidden; }
+.grain .nm { transition: color .45s var(--out); }
+/* 굵기를 바꾸면 줄이 다시 나뉘므로, 자리를 그대로 둔 채 획만 두껍게 그린다 */
+.grain .nm.bare { color: var(--rice); -webkit-text-stroke: .55px currentColor; }
+.grain.fade .c.gone { visibility: visible; opacity: 0; transition: opacity .35s linear; }
+
+/* 남은 이름 */
+.yield { margin-top: 1rem; }
+.yield h2 { margin: 0; font: 400 1.75rem/1.2 var(--brush); color: var(--rice); }
+.yield-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 1rem; margin-bottom: .35rem; }
+.legend { display: flex; align-items: center; gap: .4rem; margin: 0; font-size: .82rem; line-height: 1.45; color: var(--husk); }
+.legend[hidden] { display: none; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: grid; gap: .05rem; padding: .5rem 0 .55rem; border-top: 1px solid rgb(246 245 236 / .22); overflow: hidden; transition: opacity .25s linear; }
+.rows li.away .name { opacity: .45; }
+.rows li.flown { opacity: 0; }
+.head { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .75rem; }
+.rows .name { font: 700 1.25rem/1.3 var(--sys); color: var(--rice); text-decoration: none; }
+.rows a.name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+/* 쌀알 한 톨이 그 이름을 부른 AI 한 곳이다 */
+.grains { display: inline-flex; gap: 3px; padding-right: 2px; }
+.grains i { width: 7px; height: 12px; border: 1.5px solid rgb(246 245 236 / .4); border-radius: 50%; transform: rotate(22deg); }
+.grains i.on { background: var(--rice); border-color: var(--rice); }
+.rows:not(.hold) .grains i.on { animation: grain-in .42s var(--out) both; animation-delay: calc(var(--i) * 55ms); }
+@keyframes grain-in { from { opacity: 0; transform: translateY(-10px) rotate(-35deg); } to { opacity: 1; transform: rotate(22deg); } }
+.rows .nums { font: 400 .88rem/1.45 var(--sys); font-variant-numeric: tabular-nums; color: var(--husk); }
+.rows.hold .name, .rows.hold .grains, .rows.hold .nums { visibility: hidden; }
+.stage { margin: 0; padding-top: .9rem; border-top: 1px solid rgb(246 245 236 / .22); font-size: .95rem; color: var(--rice); min-height: 2.6em; }
+.acts { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .9rem; }
+.solid, .line { min-height: 3rem; padding: 0 1.15rem; font: 700 1rem/1 var(--labelface); border-radius: 2px; cursor: pointer; }
+.solid { border: 0; background: var(--rice); color: var(--paddy-ink); }
+.line { border: 1.5px solid var(--rice); background: transparent; color: var(--rice); }
+.solid:active, .line:active, .stamp:active { transform: translateY(1px); }
+.fly { position: fixed; left: 0; top: 0; z-index: 7; margin: 0; white-space: nowrap; pointer-events: none; font: 700 1rem/1.3 var(--sys); color: var(--rice); transform-origin: 0 0; will-change: transform; }
+
+/* 내가 받은 답 붙여 넣기 */
+.paste { margin-top: 1rem; }
+.paste label { display: block; margin-bottom: .45rem; font-weight: 700; color: var(--rice); }
+.paste textarea { display: block; width: 100%; padding: .8rem; border: 2px solid var(--paddy-ink); background: var(--rice); color: var(--paddy-ink); caret-color: var(--paddy-ink); font-size: 1rem; line-height: 1.6; border-radius: 2px; resize: vertical; }
+.err { margin: .5rem 0 0; min-height: 1.5em; font-size: .9rem; color: var(--rice); font-weight: 700; }
+
+/* 없는 주소 */
+.lost { padding-top: 1.5rem; }
+.lost h1 { margin: 1.2rem 0 .4rem; font: 400 2.1rem/1.2 var(--brush); color: var(--rice); }
+.lost p { margin: 0 0 1.2rem; max-width: 26rem; }
+.lost a.solid { display: inline-flex; align-items: center; text-decoration: none; }
+
+/* 다른 질문 */
+.more { margin-top: 2.6rem; }
+.more h2 { margin: 0 0 .3rem; font: 400 1.75rem/1.2 var(--brush); color: var(--rice); }
+.more ul { list-style: none; margin: 0; padding: 0; }
+.more li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: .75rem; border-top: 1px solid rgb(246 245 236 / .22); }
+.more a { display: block; padding: .8rem 0; color: var(--rice); font-size: 1rem; line-height: 1.4; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+.more a[aria-current] { text-decoration: none; font-weight: 700; }
+.more span { font-size: .8rem; color: var(--husk); }
+
+.fine { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid rgb(246 245 236 / .22); font-size: .8rem; line-height: 1.6; color: var(--husk-soft); }
+.fine h2 { margin: 0 0 .4rem; font: 700 .9rem/1.4 var(--labelface); color: var(--husk); }
+.fine p { margin: 0 0 .45rem; }
+.fine a { color: var(--rice); text-underline-offset: .2em; }
+
+/* 아래 띠: 중량과 불기 단추 */
+.bar { position: fixed; z-index: 8; left: 0; right: 0; bottom: 0; background: var(--paddy-deep); padding-bottom: env(safe-area-inset-bottom); }
+.bar::before { content: ""; position: absolute; left: 0; right: 0; top: 5px; height: 2px; background: var(--stitch-rice) repeat-x; opacity: .55; }
+.bar-in { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .9rem; max-width: 34rem; height: var(--bar); margin: 0 auto; padding: .5rem 1.25rem 0; }
+.scale { display: grid; line-height: 1; }
+.scale-k { font: 700 .75rem/1 var(--labelface); color: var(--husk); }
+.scale-v { margin-top: .25rem; font: 400 2rem/1 var(--bagface); color: var(--rice); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.scale-u { margin-left: .15rem; font-size: 1.05rem; }
+.say { min-width: 0; }
+.hint { margin: 0; font-size: .85rem; line-height: 1.35; color: var(--rice); }
+button.text[hidden] { display: none; }
+button.text { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--husk); font: 700 .8rem/1.2 var(--labelface); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; cursor: pointer; }
+.stamp { position: relative; width: 4.6rem; height: 4.6rem; border: 0; border-radius: 50%; background: var(--rice); color: var(--stamp); font: 400 1.7rem/1 var(--brush); cursor: pointer; box-shadow: 0 6px 14px rgb(2 26 17 / .5); user-select: none; -webkit-user-select: none; }
+.stamp::before { content: ""; position: absolute; inset: 5px; border: 2px solid currentColor; border-radius: 50%; opacity: .85; }
+.stamp::after { content: ""; position: absolute; inset: -5px; border: 2px solid var(--rice); border-radius: 50%; opacity: 0; transform: scale(calc(1 + var(--w) * .45)); }
+.stamp.listening::after { opacity: calc(.35 + var(--w) * .65); }
+.stamp span { position: relative; }
+
+#air { position: fixed; inset: 0; z-index: 9; width: 100%; height: 100%; pointer-events: none; }
+
+@media (min-width: 40rem) {
+  .bag { box-shadow: 0 0 0 1px rgb(246 245 236 / .08), 0 30px 80px rgb(2 20 13 / .6); }
+}
+/* 넓은 화면: 왼쪽에 포대의 인쇄 면, 오른쪽에 내용물 */
+@media (min-width: 62rem) {
+  .bag { display: grid; grid-template-columns: 22rem minmax(0, 1fr); column-gap: 3.5rem; align-content: start; max-width: 66rem; padding-left: 2.5rem; padding-right: 2.5rem; }
+  .seam { grid-column: 1 / -1; }
+  .seam::before, .seam::after { left: -2.5rem; right: -2.5rem; }
+  .tail { right: auto; left: 21.9rem; }
+  .bag > header { position: sticky; top: 1.25rem; align-self: start; }
+  .bag > main { padding-top: .6rem; }
+  .bag > nav, .bag > footer { grid-column: 2; }
+  .mark { font-size: 7.5rem; }
+  .claim { font-size: 2.1rem; }
+  .grain { margin-top: 0; font-size: 1.06rem; }
+  .yield { margin-top: 0; }
+  .bar-in { max-width: 66rem; padding-left: 2.5rem; padding-right: 2.5rem; }
+}
+/* 휴대폰을 눕혔을 때: 이름과 표시사항을 나란히 두고 아래 띠를 낮춘다 */
+@media (max-height: 30rem) and (min-width: 36rem) and (max-width: 61.99rem) {
+  :root { --bar: 4.6rem; }
+  .bag { max-width: 54rem; }
+  .tail { display: none; }
+  .bag > header { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 1.5rem; align-items: start; }
+  .brand { grid-template-columns: auto; gap: 0; }
+  .mark { font-size: 4.4rem; }
+  .claim { margin: .2rem 0 0; font-size: 1.2rem; }
+  .label { margin-top: .35rem; }
+  .bar-in { max-width: 54rem; }
+  .stamp { width: 3.7rem; height: 3.7rem; font-size: 1.4rem; }
+  .scale-v { font-size: 1.6rem; }
+}
+@media (max-width: 22rem) {
+  .mark { font-size: 4.6rem; }
+  .claim { font-size: 1.45rem; }
+  .bar-in { gap: .6rem; }
+  .row { grid-template-columns: 3.6rem 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tail, .grain .nm, .rows li { transition: none; }
+  .rows:not(.hold) .grains i.on { animation: none; }
+}

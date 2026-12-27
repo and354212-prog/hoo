@@ -1,0 +1,19 @@
+{
+ "sample": true,
+ "source": null,
+ "week": null,
+ "fetched_at": null,
+ "questions": [
+  {
+   "slug": "sample",
+   "text": "눈 안 아픈 공부용 스탠드 추천해 줘",
+   "category": {
+    "key": null,
+    "name": "조명"
+   },
+   "week": null,
+   "panel": 6,
+   "names": 9
+  }
+ ]
+}

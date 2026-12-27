@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>미리보기 그림 원본</title>
+<style>
+@font-face { font-family: "Hoo Brush"; src: url("../public/fonts/hoo-brush.woff2") format("woff2"); }
+@font-face { font-family: "Hoo Label"; font-weight: 700; src: url("../public/fonts/hoo-label-700.woff2") format("woff2"); }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1200px; height: 630px; background: #0d5237; color: #ecd08a; font-family: "Hoo Label", sans-serif; position: relative; overflow: hidden; }
+.s1, .s2 { position: absolute; left: 0; right: 0; height: 4px; background-repeat: repeat-x; background-size: 32px 4px; }
+.s1 { top: 30px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='2'%3E%3Crect width='9' height='2' fill='%23f6f5ec'/%3E%3C/svg%3E"); }
+.s2 { top: 44px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='2'%3E%3Crect x='7' width='9' height='2' fill='%23ecd08a'/%3E%3C/svg%3E"); }
+.mark { position: absolute; left: 84px; top: 96px; font: 400 400px/.86 "Hoo Brush"; color: #f6f5ec; }
+.claim { position: absolute; left: 500px; top: 196px; font: 400 104px/1.14 "Hoo Brush"; }
+.stamp { position: absolute; right: 84px; bottom: 70px; width: 170px; height: 170px; border-radius: 50%; background: #f6f5ec; color: #c4271d; display: grid; place-items: center; font: 400 62px/1 "Hoo Brush"; }
+.stamp::before { content: ""; position: absolute; inset: 10px; border: 4px solid currentColor; border-radius: 50%; }
+.src { position: absolute; left: 96px; bottom: 76px; font-size: 30px; color: #f6f5ec; }
+.icon { display: none; }
+body.icon { width: 180px; height: 180px; }
+body.icon > * { display: none; }
+body.icon .big { display: block; position: absolute; left: 0; right: 0; top: 22px; text-align: center; font: 400 150px/.86 "Hoo Brush"; color: #f6f5ec; }
+.big { display: none; }
+</style>
+<body>
+<div class="s1"></div><div class="s2"></div>
+<div class="mark">후</div>
+<div class="claim">불면 이름만<br>남습니다</div>
+<div class="src">출처 GenRank.com</div>
+<div class="stamp">불기</div>
+<div class="big">후</div>
+</body>
+</html>

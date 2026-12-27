@@ -1,0 +1,64 @@
+name: 자료 받고 배포하기
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 월요일 오전 6시 17분 한국 시각. GenRank.com 한국어 지수는 주마다 잰다.
+    - cron: '17 21 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: GenRank.com 답 받기
+        id: fetch
+        continue-on-error: true
+        env:
+          # 키는 저장소 Secret 에만 둔다. 코드와 화면, 로그에는 나오지 않는다.
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: python tools/fetch_genrank.py
+      - name: 받지 못했으면 알리기
+        if: steps.fetch.outcome == 'failure'
+        run: echo "::warning::GenRank.com 답을 받지 못해 전에 있던 자료로 배포합니다. 위 단계의 기록을 확인하세요."
+      - name: 페이지 만들기
+        run: python tools/build_pages.py
+      - name: 바뀐 자료 저장소에 올리기
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public
+          if git diff --cached --quiet; then
+            echo "바뀐 것이 없습니다."
+          else
+            git commit -m "자료 갱신"
+            git push || (git pull --rebase origin main && git push)
+          fi
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

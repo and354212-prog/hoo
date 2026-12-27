@@ -1,5 +1,6 @@
 // 후: AI의 긴 답에 바람을 불면 꾸밈말은 날아가고 이름과 숫자만 남는다.
 import { Wind } from './wind.js';
+import { locate } from './match.js';
 
 const $ = (s) => document.querySelector(s);
 const el = (tag, cls) => { const e = document.createElement(tag); if (cls) e.className = cls; return e; };
@@ -9,8 +10,10 @@ const comma = (n) => n.toLocaleString('ko-KR');
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const HUSK = '#ecd08a', RICE = '#f6f5ec';
 
-const UNIT = '만\\s?원|원대|원|단계|시간|개월|년|인치|퍼센트|곳|개|분|%|(?:mm|cm|kg|mAh|GB|ms|dB|ml|Hz|K|W|g|L)(?![A-Za-z])';
-const NUM = new RegExp(`(?:Ra\\s?)?\\d+(?:,\\d{3})*(?:\\.\\d+)?(?:\\s?(?:${UNIT}))?`, 'g');
+// 값을 뜻하는 숫자만 남긴다. 단위가 붙었거나 천 단위 쉼표가 있는 숫자다. 목록 번호나 연도 같은 맨숫자는 꾸밈말과 함께 날아간다
+const UNIT = '만\\s?원|천\\s?원|원대|원|%|퍼센트|위|단계|시간|개월|인치|켤레|봉지|인분|칼로리|스코빌|루멘|니트|분(?!기)|개|종|초|곳|명|회|배|형|평|'
+  + '(?:kcal|SHU|mAh|kWh|Wh|kW|GB|TB|MB|Hz|dB|Pa|rpm|fps|mm|cm|km|kg|mg|ml|lm|ms|g|L|m|W|V|A|K)(?![A-Za-z])';
+const NUM = new RegExp(`(?:Ra\\s?)?\\d+(?:,\\d{3})*(?:\\.\\d+)?(?:\\s?(${UNIT}))?`, 'g');
 
 const grain = $('#grain'), yieldBox = $('#yield'), rows = $('#rows'), stage = $('#stage'), legend = $('#legend');
 const blowBtn = $('#blow'), blowText = $('#blow-t'), hint = $('#hint'), nomic = $('#nomic');
@@ -26,20 +29,11 @@ const S = { phase: 'full', mode: 'mic', denied: false, front: 0, queue: [], qi: 
 
 /* 글을 이름, 숫자, 나머지로 가른다 */
 function tokens(line, names) {
-  const marks = [], low = line.toLowerCase();
-  for (const n of names) {
-    const key = n.toLowerCase();
-    let i = 0;
-    while (key && (i = low.indexOf(key, i)) !== -1) {
-      if (!marks.some((m) => i < m.e && i + n.length > m.s)) marks.push({ s: i, e: i + n.length, t: 'nm', name: n });
-      i += n.length;
-    }
-  }
+  const marks = locate(line, names);
   for (const m of line.matchAll(NUM)) {
     const s = m.index, e = s + m[0].length;
     if (marks.some((k) => s < k.e && e > k.s)) continue;
-    // 줄 머리의 번호는 숫자로 치지 않는다
-    if (/^\d+$/.test(m[0]) && line.slice(0, s).trim() === '' && /^[.)]\s/.test(line.slice(e))) continue;
+    if (!m[1] && !/,\d{3}/.test(m[0]) && !/^Ra/.test(m[0])) continue;
     marks.push({ s, e, t: 'num' });
   }
   marks.sort((a, b) => a.s - b.s);
@@ -277,7 +271,11 @@ function gather() {
 function stageSay() {
   const n = (k) => rows.querySelectorAll(`li[data-said="${k}"]:not(.away)`).length;
   const all = rows.querySelectorAll('li:not(.away)').length;
-  if (!all) { stage.textContent = current.pasted ? '아는 이름이 없었습니다. 굵게 쓴 말과 목록 머리말, 이 질문에서 AI들이 부른 이름만 남길 수 있습니다.' : '이 답에는 이름이 하나도 없었습니다.'; S.phase = 'done'; }
+  if (!all) {
+    stage.textContent = S.step > 0 ? '여러 곳이 함께 부른 이름이 하나도 없었습니다.'
+      : current.pasted ? '아는 이름이 없었습니다. 굵게 쓴 말과 목록 머리말, 이 질문에서 AI들이 부른 이름만 남길 수 있습니다.' : '이 답에는 이름이 하나도 없었습니다.';
+    S.phase = 'done';
+  }
   else if (S.step === 0 && n(1)) stage.textContent = `더 세게 불면 한 곳만 부른 이름 ${count(n(1))} 개가 날아갑니다.`;
   else if (S.step <= 1 && n(2)) { S.step = 1; stage.textContent = `한 번 더 세게 불면 두 곳만 부른 이름 ${count(n(2))} 개도 날아갑니다.`; }
   else { stage.textContent = rows.querySelector('li[data-said="0"]') ? '남은 이름입니다.' : '여러 곳이 함께 부른 이름만 남았습니다.'; S.phase = 'done'; }

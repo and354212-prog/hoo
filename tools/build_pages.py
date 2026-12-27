@@ -82,7 +82,9 @@ def main():
     index = json.loads((PUB / 'data' / 'index.json').read_text(encoding='utf8'))
     data = [json.loads((PUB / 'data' / 'q' / f"{q['slug']}.json").read_text(encoding='utf8')) for q in index['questions']]
     shutil.rmtree(PUB / 'q', ignore_errors=True)
-    (PUB / 'index.html').write_text(page(data[0], '', index, True), encoding='utf8')
+    # 첫 화면에는 여러 곳이 함께 부른 이름이 가장 많은 질문을 둔다. 더 세게 불었을 때 남는 것이 있어야 하기 때문이다
+    home = max(data, key=lambda d: sum(n['said'] - 1 for n in d['names']))
+    (PUB / 'index.html').write_text(page(home, '', index, True), encoding='utf8')
     urls = [SITE]
     if not index.get('sample'):
         for d in data:

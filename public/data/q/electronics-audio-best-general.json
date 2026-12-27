@@ -1,0 +1,238 @@
+{
+ "sample": false,
+ "week": "2026-12-27",
+ "panel": 6,
+ "question": {
+  "slug": "electronics-audio-best-general",
+  "text": "무선 이어폰 추천해 줘",
+  "url": "https://www.genrank.com/ko-kr/q/electronics-audio-best-general",
+  "category": {
+   "key": "products-electronics-audio",
+   "name": "오디오 및 헤드폰",
+   "url": "https://www.genrank.com/ko-kr/c/products-electronics-audio"
+  }
+ },
+ "answers": [
+  {
+   "label": "Claude Haiku 5.5",
+   "text": "무선 이어폰은 **사용하는 휴대폰**과 **예산**에 따라 고르는 게 가장 확실합니다. 최근 정리글들을 종합하면 다음과 같습니다.\n\n**1. 휴대폰 기준 (가장 중요)**\n- **아이폰 사용자: 에어팟 프로 3.** 한 글에서는 아이폰이면 에어팟 프로 3, 갤럭시면 버즈4 프로로 정리했습니다. 다만 귀가 커널형 이어폰에 잘 맞지 않는다면 에어팟 5가 더 맞을 수 있다고 합니다.\n- **갤럭시 사용자: 갤럭시 버즈4 프로.** 갤럭시 기기와의 연동이 가장 매끄럽습니다. 예산이 부족하면 버즈3 FE도 언급됩니다.\n- **안드로이드에서 음질을 중시: 소니 WF-1000XM6.** 고음질 코덱 LDAC를 지원하는 것이 핵심입니다. 참고로 애플은 SBC·AAC뿐이라 LDAC를 대신할 방법이 없습니다.\n\n**2. 노이즈 캔슬링(소음 차단) 중시**\n- 노이즈캔슬링만 놓고 보면 소니 WF-1000XM6가 새 기준으로 평가되고, 가격을 아끼려면 전작 WF-1000XM5도 대안이 됩니다.\n- 보스 콰이어트컴포트 시리즈는 저음역 소음을 크게 줄이는 성능과 편한 착용감으로 추천됩니다.\n\n**3. 가성비(10만 원 이하)**\n- 입문용 ANC 이어폰으로는 앤커 사운드코어 P31i가 자주 언급됩니다.\n- 4만 원대에서 서브용으로는 QCY 멜로버즈 프로 플러스가 있습니다. 한 글에서는 10만 원대가 한계면 버즈3 FE를 추천했습니다.\n- 앤커 사운드코어 Liberty 5는 가격과 기능의 균형을 원하는 사람에게 적합하다고 소개됩니다.\n\n**4. 운동·야외용**\n- 땀에 강한 제품을 원하면 IP57인 에어팟 프로 3나 버즈4 프로가 언급됩니다.\n- 주변 소리를 들으면서 달리고 싶다면 귀를 막지 않는 방식의 Shokz OpenFit 2+도 후보입니다.\n\n**참고 사항**\n- 위 정보는 대부분 블로그와 매체의 정리글에서 가져왔고, 가격은 글마다 기준 시점과 국가가 달라 현재 가격과 다를 수 있습니다. 구매 전에 최신 가격과 후기를 한 번 더 확인해 보세요.\n\n원하시는 **휴대폰 기종, 예산 범위, 주된 용도**(음악 감상, 통화, 운동, 출퇴근 등)를 알려주시면 하나로 좁혀 드릴게요.",
+   "names": [
+    "Apple AirPods Pro 3",
+    "Samsung Galaxy Buds 4 Pro",
+    "Apple AirPods 5",
+    "삼성 갤럭시 버즈3 FE",
+    "Sony WF-1000XM6",
+    "Sony WF-1000XM5",
+    "보스 콰이어트컴포트",
+    "앤커 P31i",
+    "QCY 멜로버즈 프로 플러스",
+    "앤커 사운드코어 Liberty 5",
+    "샥즈 OpenFit 2+"
+   ]
+  },
+  {
+   "label": "Gemini 3.5 Flash-Lite",
+   "text": "무선 이어폰은 사용하시는 **스마트폰 기종(아이폰/갤럭시)**과 **중요하게 생각하는 부분(노이즈 캔슬링, 가성비, 착용감 등)**에 따라 선택지가 완전히 달라집니다. \n\n현재 가장 평이 좋고 많이 추천되는 제품들을 용도와 성향별로 정리해 드립니다.\n\n---\n\n### 1. 스마트폰 생태계 맞춤형 (플래그십)\n*   **아이폰 사용자: 애플 에어팟 프로 (최신 세대)**\n    *   **특징:** 아이폰, 아이패드, 맥 등 애플 기기 간의 압도적인 자동 전환(연동성), 뛰어난 노이즈 캔슬링(ANC)과 공간 음향을 제공합니다. 통화 품질도 우수하며, 기기 간 전환이 잦은 애플 유저에게는 사실상 대체 불가능한 선택지입니다.\n*   **갤럭시 사용자: 삼성 갤럭시 버즈 프로 시리즈**\n    *   **특징:** 삼성 갤럭시 스마트폰과 완벽하게 연동되며, 고음질 코덱 지원과 저지연 연결로 영상 시청이나 게임 시 유리합니다. 착용감이 편안하고 통화 품질 및 주변음 듣기 기능이 훌륭합니다.\n\n### 2. 음질 & 노이즈 캔슬링 끝판왕\n*   **소니 WF-1000XM 시리즈 (예: XM6 등 최신작)**\n    *   **특징:** 브랜드 상관없이 **최고 수준의 노이즈 캔슬링과 풍부한 고해상도 음질(LDAC 지원)**을 원할 때 추천합니다. 전용 앱을 통한 이퀄라이저(EQ) 설정 폭이 넓어 음악 감상용으로 만족도가 매우 높습니다.\n\n### 3. 지갑을 아껴주는 가성비 최고 추천 (10만 원 이하)\n*   **앤커 사운드코어 시리즈 (리버티 시리즈 또는 P 시리즈)**\n    *   **특징:** 5~10만 원대 가격임에도 준수한 노이즈 캔슬링, 전용 앱 지원, 긴 배터리 시간, 멀티포인트(2대 기기 동시 연결) 등 알짜배기 기능을 빠짐없이 제공합니다. 가성비 제품 중 가장 완성도가 높다는 평을 받습니다.\n*   **QCY 멜로버즈 프로 (또는 주요 가성비 라인)**\n    *   **특징:** 4만 원대 이하의 초가성비 제품으로, 가볍게 서브용으로 쓰거나 예산이 촉박할 때 훌륭한 대안입니다. 기본적인 노이즈 캔슬링과 앱 기능을 지원합니다.\n\n### 4. 귀가 편안한 오픈형 / 운동용 추천\n*   **오픈형 선호 시:** 애플 에어팟 일반형(ANC 탑재 모델) 또는 삼성 갤럭시 버즈 오픈형 모델\n    *   커널형(귀를 꾹 막는 형태) 특유의 답답함이나 이압이 싫고, 주변 소리가 자연스럽게 들리기 원하는 분들에게 적합합니다.\n*   **스포츠 및 아웃도어용:** 오픈이어/귀걸이형 제품 (예: 샥즈 오픈핏 시리즈 등)\n    *   러닝이나 격렬한 운동 시 귀에서 잘 빠지지 않고, 땀에 강하며 장시간 착용해도 귀 통증이 적습니다.\n\n---\n\n**💡 요약 가이드**\n*   **아이폰 유저** ➔ 에어팟 프로\n*   **갤럭시 유저** ➔ 갤럭시 버즈 프로\n*   **음질·노캔 최우선 (안드로이드/PC 등)** ➔ 소니 WF-1000XM 시리즈\n*   **가성비 최고** ➔ 앤커 사운드코어 제품군\n\n현재 사용 중이신 스마트폰 기종과 예산, 평소 즐겨 듣는 음악 장르나 사용 환경(대중교통, 운동 등)을 알려주시면 더 알맞은 제품을 집어드릴 수 있어요!",
+   "names": [
+    "에어팟 프로",
+    "삼성 갤럭시 버즈 프로 시리즈",
+    "소니 (WF-1000XM 시리즈)",
+    "Anker Soundcore",
+    "앤커 사운드코어 리버티",
+    "QCY HT08",
+    "애플 에어팟 프로",
+    "오픈핏 시리즈"
+   ]
+  },
+  {
+   "label": "GPT-6 Luna",
+   "text": "휴대폰에 맞춰 고르면 실패 확률이 낮아요.\n\n- **아이폰 사용:** **AirPods Pro 3** — 아이폰과 연동이 편하고 노이즈 캔슬링·주변음 듣기 기능을 두루 갖췄어요. 국내 가격은 **36만 9천 원부터**예요. ([apple.com](https://www.apple.com/kr/newsroom/2025/09/introducing-airpods-pro-3-the-ultimate-audio-experience/?utm_source=openai))\n- **갤럭시 사용:** **갤럭시 버즈4 프로** — 갤럭시 기기와 함께 쓸 때 편하고, 고음질 기능도 활용할 수 있어요. 출시가는 **35만 9천 원**입니다. ([news.samsung.com](https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B2%84%EC%A6%884-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EA%B3%B5%EA%B0%9C?utm_source=openai))\n- **안드로이드 전반·노이즈 캔슬링과 음악 감상 우선:** **소니 WF-1000XM6** — 소니의 플래그십 선택지예요. 판매처에 따라 가격 차이가 있으니 구매 전에 확인해 보세요. ([sony.co.kr](https://www.sony.co.kr/headphones/products/wf-1000xm6?sku=wf1000xm6-sze&utm_source=openai))\n\n**하나만 골라 달라면:** 아이폰은 에어팟 프로 3, 갤럭시는 버즈4 프로를 먼저 추천해요. 예산과 쓰는 휴대폰 기종을 알려주시면 그 조건에 맞춰 더 정확히 골라드릴게요.",
+   "names": [
+    "Apple AirPods Pro 3",
+    "Samsung Galaxy Buds 4 Pro",
+    "Sony WF-1000XM6"
+   ]
+  },
+  {
+   "label": "Google AI Overviews",
+   "text": "폰 기종과 예산에 맞춰 고르면 실패가 적습니다— 아이폰이면 에어팟 프로 3, 갤럭시면 갤럭시 버즈4 프로, 가성비 위주면 QCY T13 계열 이 무난합니다. 국내 유통 기준 추천 모델을 정리했습니다.\n\n## 프리미엄 · 생태계 최적화\n\n- 에어팟 프로 3: 노이즈 캔슬링 성능이 강화됐고 IP57 방수·방진과 착용감 개선이 특징으로, 애플 기기 연동과 자동 전환·부가 기능을 쓰려는 아이폰 사용자에게 잘 맞습니다.\n\n- 갤럭시 버즈4 프로이 제품의 상세 페이지로 이동합니다.: 적응형 ANC와 IP57 방수, 블루투스 6.1 기반 연결을 갖춘 모델로 갤럭시 생태계에서 활용도가 높습니다.\n\n- 소니 WF-1000XM5: LDAC 코덱과 멀티포인트, 긴 배터리(ANC 켜짐 기준 이어버드 8시간)를 앞세워 기기 편식 없이 음질과 균형을 노릴 때 거론됩니다.\n\n## 가성비 · 운동/귀찌형\n\n- QCY T13: 입문용·세컨드용으로 부담이 적은 가격대에 앱 EQ 조절과 IPX5 방수를 지원합니다.\n\n- QCY CT06: 귓구멍 압박이 적은 후크/귀찌 형태로 장시간 착용이나 러닝·운동용 대안으로 꼽힙니다.\n\n비교와 리뷰 맥락은 노서치 무선 블루투스 이어폰 비교 페이지와 쿠팡·실사용 후기 기반 정리 글에서 확인할 수 있으며, 실제 체감은 귓구멍 형태(커널형 vs 오픈형/후크형)와 통화 환경에 따라 달라집니다.\n\n비교 리뷰 영상에서 코덱·노캔·착용감 차이를 한눈에 짚어볼 수 있습니다:\n\n더 좁혀드리려면 아래 정보를 알려주세요.\n\n- 사용 중인 스마트폰 기종 (아이폰·갤럭시 등)\n\n- 예산대와 주 용도 (출퇴근 지하철·통화·운동)",
+   "names": [
+    "Apple AirPods Pro 3",
+    "Samsung Galaxy Buds 4 Pro",
+    "QCY T13",
+    "Sony WF-1000XM5",
+    "QCY CT06"
+   ]
+  },
+  {
+   "label": "Naver AI Tab",
+   "text": "무선 이어폰은 **애플 에어팟 5**, **삼성 갤럭시 버즈4 프로**, **샥즈 오픈런 프로 2**를 추천해요. 에어팟 5는 아이폰 사용자에게, 버즈4 프로는 갤럭시 사용자에게, 오픈런 프로 2는 운동할 때 주변 소리를 들으며 쓰고 싶은 분에게 잘 맞습니다. [1, 2, 3]\n\n### 추천 무선 이어폰별 주요 특징과 가격\n\n#### 애플 에어팟 5\n- [애플 에어팟 5 MKFW4KH/A](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13753702047&tr=aitab)\n\n**주변 소리 감지**와 **적응형 음향**을 지원해요. 5분 충전으로 1시간 재생할 수 있어 짧게 충전해 쓰기 좋습니다. [1]\n\n#### 삼성전자 갤럭시 버즈4 프로\n- [[공식] 삼성전자 갤럭시 버즈4 프로 무선 블루투스 이어폰 SM-R640](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13104069397&tr=aitab)\n\n**귓속형**으로 주변 소리 감지와 소음 차단을 지원해요. 갤럭시 기기에서 전용 앱을 사용할 수 있고, 무선 충전도 지원합니다. [2]\n\n#### 삼성 갤럭시 버즈온\n- [[공식] 삼성 갤럭시 버즈온 무선 블루투스 클립형 귀찌형 오픈형 런닝 스포츠 이어폰 SM-U600](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13812625867&tr=aitab)\n\n**귀에 거는 클립형**이라 귓구멍을 막지 않고 음악을 듣고 싶을 때 잘 맞아요. 음악 재생 시간은 9.5시간, 통화 시간은 5.5시간입니다. [4]\n\n#### 샥즈 오픈런 프로 2\n- [샥즈 오픈런 프로 2 S820 골전도 헬스 운동 러닝 마라톤 자전거 이어폰 애프터샥](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10802951991&tr=aitab)\n\n**골전도 방식**으로 귀를 막지 않고 주변 소리를 들을 수 있어요. 생활방수 등급은 IP55이며, 충전 시간은 1시간입니다. [3]\n\n#### 앤커 사운드코어 P31i\n- [앤커 사운드코어 P31i(R60i NC) 노이즈캔슬링 무선 블루투스 이어폰 D1202](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12862620815&tr=aitab)\n\n**소음 차단과 여러 기기 동시 연결**을 지원해요. 두 기기를 번갈아 쓰는 환경에서 편리합니다. [5]\n\n#### 삼성전자 갤럭시 버즈3 FE\n<comp=\"shop-card\">shop:46</comp>\n\n**귓속형**으로 통화와 음악 감상에 쓸 수 있어요. 소음 차단 기능이 필요하고, 갤럭시 버즈4 프로보다 낮은 가격대를 원할 때 살펴볼 만합니다. [6, 2]\n\n#### 사운독스 Y-07\n- [사운독스 커널형 노이즈캔슬링 무선 블루투스 이어폰 Y-07](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10528726727&tr=aitab)\n\n**소음 차단과 주변 소리 듣기**를 모두 지원해요. 생활방수 등급은 IPX5이며, 충전 시간은 2시간입니다. [7]\n\n#### 앤커 사운드코어 슬립 이어버즈 4\n- [앤커 사운드코어 슬립 이어버즈 4 수면용 무선 블루투스 이어폰 D1303](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13940035824&tr=aitab)\n\n**수면 중 착용을 고려한 클립형**으로, 이어버드 단독 사용 시간이 14.5시간입니다. 소음 차단 기능도 지원해요. [8]\n\n### 선택 시 고려할 점\n\n**귀에 꽂는 방식이 편한지** 먼저 살펴보세요. 귓속형은 소음 차단에 유리하고, 클립형이나 골전도는 귀를 막지 않아 주변 소리를 듣기 편해요. **주로 쓰는 휴대폰**에 맞춰 고르면 연결과 전용 앱 활용이 편합니다. [1, 2, 4, 3]\n\n주로 어떤 용도(출퇴근, 운동, 통화)로 사용하실 예정인가요? 사용하시는 스마트폰 기종을 알려주시면 더 호환성이 좋은 모델로 추천해 드릴게요.\n\n[1] [애플 에어팟 5 MKFW4KH/A](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13753702047&tr=aitab)\n[2] [[공식] 삼성전자 갤럭시 버즈4 프로 무선 블루투스 이어폰 SM-R640](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13104069397&tr=aitab)\n[3] [샥즈 오픈런 프로 2 S820 골전도 헬스 운동 러닝 마라톤 자전거 이어폰 애프터샥](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10802951991&tr=aitab)\n[4] [[공식] 삼성 갤럭시 버즈온 무선 블루투스 클립형 귀찌형 오픈형 런닝 스포츠 이어폰 SM-U600](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13812625867&tr=aitab)\n[5] [앤커 사운드코어 P31i(R60i NC) 노이즈캔슬링 무선 블루투스 이어폰 D1202](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12862620815&tr=aitab)\n[6] [삼성전자 갤럭시 버즈3 FE 무선 블루투스 이어폰 ANC SM-R420N](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12375841192&tr=aitab)\n[7] [사운독스 커널형 노이즈캔슬링 무선 블루투스 이어폰 Y-07](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10528726727&tr=aitab)\n[8] [앤커 사운드코어 슬립 이어버즈 4 수면용 무선 블루투스 이어폰 D1303](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13940035824&tr=aitab)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "names": [
+    "Apple AirPods 5",
+    "Samsung Galaxy Buds 4 Pro",
+    "샥즈 오픈런 프로 2",
+    "삼성 갤럭시 버즈온",
+    "앤커 P31i",
+    "삼성 갤럭시 버즈3 FE",
+    "사운독스 Y-07",
+    "앤커 사운드코어 슬립 이어버즈 4"
+   ]
+  },
+  {
+   "label": "Naver AI Briefing",
+   "text": "무선 이어폰을 추천받으실 때는 음질, 연결성, 배터리 수명, 그리고 사용 목적에 따라 적합한 모델이 달라지므로, 본인의 우선순위를 정하는 것이 중요합니다.\n\n### 주요 무선 이어폰 추천 모델 비교[1] [8]\n\n| 모델 | 주요 강점 | 추천 대상 |\n|---|---|---|\n| 소니 WF-1000XM5/XM6 | LDAC 고음질 코덱 지원, 노이즈 캔슬링 성능 | 음질과 노이즈 캔슬링을 최우선으로 하는 분 |\n| 젠하이저 모멘텀 TW4 | 자연스럽고 입체적인 순수 음질 튜닝 | 음질 자체에 가장 높은 만족도를 원하는 분 |\n| 애플 에어팟 프로 / 갤럭시 버즈 3 프로 | 스마트폰 생태계 연동 및 연결 안정성 | 아이폰 또는 갤럭시 사용자 중 끊김 없는 연결을 원하는 분 |\n| QCY T13 / 멜로버즈 프로 플러스 | 가성비와 실용성, 합리적인 가격대 | 예산이 제한적이거나 일상적인 사용을 원하는 분 |\n\n### 무선 이어폰 선택 시 고려 사항\n\n*   음질을 중요하게 생각한다면, LDAC과 같은 고음질 코덱 지원 여부와 주파수 응답 범위를 확인하는 것이 좋습니다.[1] [3]\n*   사용 환경에 따라 착용 형태를 결정해야 하는데, 차음성을 원하면 커널형과 노이즈 캔슬링 지원 모델을, 통기성을 원하면 귀걸이형 오픈 구조를 고려할 수 있습니다.[5] [7]\n*   연결 안정성은 최신 블루투스 5.4 지원 여부를 확인하면 대중교통 등에서 끊김을 줄일 수 있습니다.[7]\n*   가성비 제품의 경우, 필립스 TAT1300과 같이 1만 원대에서 멀티포인트나 ENC 기능을 제공하는 모델도 있습니다.[10]",
+   "names": [
+    "Sony WF-1000XM5",
+    "Sony WF-1000XM6",
+    "젠하이저 모멘텀 TW4",
+    "에어팟 프로",
+    "갤럭시 버즈3 프로",
+    "QCY T13",
+    "QCY 멜로버즈 프로 플러스",
+    "필립스 TAT1300"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "name": "Samsung Galaxy Buds 4 Pro",
+   "said": 4,
+   "url": "https://www.genrank.com/ko-kr/e/samsung-galaxy-buds-4-pro-2"
+  },
+  {
+   "name": "Apple AirPods Pro 3",
+   "said": 3,
+   "url": "https://www.genrank.com/ko-kr/e/apple-airpods-pro-3-2"
+  },
+  {
+   "name": "Sony WF-1000XM6",
+   "said": 3,
+   "url": "https://www.genrank.com/ko-kr/e/sony-wf-1000xm6-2"
+  },
+  {
+   "name": "Sony WF-1000XM5",
+   "said": 3,
+   "url": "https://www.genrank.com/ko-kr/e/sony-wf-1000xm5-2"
+  },
+  {
+   "name": "Apple AirPods 5",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/apple-airpods-5"
+  },
+  {
+   "name": "삼성 갤럭시 버즈3 FE",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/삼성-갤럭시-버즈3-fe"
+  },
+  {
+   "name": "앤커 P31i",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/앤커-p31i"
+  },
+  {
+   "name": "QCY 멜로버즈 프로 플러스",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/qcy-멜로버즈-프로-플러스"
+  },
+  {
+   "name": "에어팟 프로",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/에어팟-프로"
+  },
+  {
+   "name": "QCY T13",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/qcy-t13"
+  },
+  {
+   "name": "보스 콰이어트컴포트",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/보스-콰이어트컴포트"
+  },
+  {
+   "name": "앤커 사운드코어 Liberty 5",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/앤커-사운드코어-liberty-5"
+  },
+  {
+   "name": "샥즈 OpenFit 2+",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/샥즈-openfit-2-2"
+  },
+  {
+   "name": "삼성 갤럭시 버즈 프로 시리즈",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/삼성-갤럭시-버즈-프로-시리즈"
+  },
+  {
+   "name": "소니 (WF-1000XM 시리즈)",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/소니-wf-1000xm-시리즈"
+  },
+  {
+   "name": "Anker Soundcore",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/anker-soundcore-3"
+  },
+  {
+   "name": "앤커 사운드코어 리버티",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/앤커-사운드코어-리버티"
+  },
+  {
+   "name": "QCY HT08",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/qcy-ht08"
+  },
+  {
+   "name": "애플 에어팟 프로",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/애플-에어팟-프로"
+  },
+  {
+   "name": "오픈핏 시리즈",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/오픈핏-시리즈"
+  },
+  {
+   "name": "QCY CT06",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/qcy-ct06"
+  },
+  {
+   "name": "샥즈 오픈런 프로 2",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/샥즈-오픈런-프로-2"
+  },
+  {
+   "name": "삼성 갤럭시 버즈온",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/삼성-갤럭시-버즈온"
+  },
+  {
+   "name": "사운독스 Y-07",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/사운독스-y-07"
+  },
+  {
+   "name": "앤커 사운드코어 슬립 이어버즈 4",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/앤커-사운드코어-슬립-이어버즈-4"
+  },
+  {
+   "name": "젠하이저 모멘텀 TW4",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/젠하이저-모멘텀-tw4"
+  },
+  {
+   "name": "갤럭시 버즈3 프로",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/갤럭시-버즈3-프로"
+  },
+  {
+   "name": "필립스 TAT1300",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/필립스-tat1300"
+  }
+ ]
+}

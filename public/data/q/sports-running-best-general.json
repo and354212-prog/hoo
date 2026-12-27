@@ -1,0 +1,221 @@
+{
+ "sample": false,
+ "week": "2026-12-27",
+ "panel": 6,
+ "question": {
+  "slug": "sports-running-best-general",
+  "text": "요즘 많이 신는 러닝화 추천해 줘",
+  "url": "https://www.genrank.com/ko-kr/q/sports-running-best-general",
+  "category": {
+   "key": "products-sports-running",
+   "name": "러닝화 및 러닝 장비",
+   "url": "https://www.genrank.com/ko-kr/c/products-sports-running"
+  }
+ },
+ "answers": [
+  {
+   "label": "Claude Haiku 5.5",
+   "text": "요즘 국내외 리뷰에서 자주 언급되는 러닝화를 용도별로 정리했습니다. 발 모양, 예산, 주로 뛰는 거리를 알려주시면 더 좁혀서 추천해 드릴 수 있어요.\n\n**1. 입문자·데일리 러닝 (가장 무난한 선택)**\n- **아식스 노바블라스트 시리즈**: 한국 커뮤니티에서는 2025~2026년 가장 인기 있는 러닝화로 꼽힙니다(노바블라스트 시리즈는 2025~2026년 가장 인기 있는 러닝화로 평가받고 있습니다). 영국 리뷰어는 최신작인 6세대를 처음 뛰는 사람에게 편안하고 믿음직한 신발로 골랐습니다(If you're buying your first proper pair of running shoes and want something very comfortable that inspires confidence as you log your first miles, go with the ASICS NOVABLAST 6.).\n- **나이키 페가수스 41**: 가격이 안정된 편이라 합리적인 선택으로 소개됩니다(현재 시점에서 가장 합리적인 선택은 가격이 안정화된 41 버전입니다.). 페가수스 42가 나왔다는 소식도 있으니 매장 재고와 가격을 함께 확인해 보세요.\n- **뉴발란스 1080 v15**: 쿠션과 안정감이 좋아 여러 리뷰에서 상위권에 올랐습니다. 발볼이 넓은 편이라면 특히 잘 맞을 수 있습니다(넓은 바닥면이 안정성을 제공해 발볼이 넓은 한국인 러너에게 특히 추천합니다.).\n\n**2. 가성비 위주**\n- **아디다스 아디제로 EVO SL**: 가볍고 가격 부담이 적은 편이라 중간 가격대 최고 모델로 평가받았습니다(the adidas Adizero Evo SL is the best mid-range running shoe we've tested.).\n- **미즈노 웨이브 라이더 30**: 내구성이 좋고 가격 대비 성능이 뛰어나다는 평이 많습니다(We named the Mizuno Wave Rider 30 the best value choice, offering a soft, stable ride for just $150.).\n- 저렴한 제품은 2만~3만 원대 국내 상품도 나와 있지만, 쿠션과 내구성은 브랜드 중급 모델과 차이가 날 수 있습니다.\n\n**3. 발볼이 넓거나 무릎·관절이 걱정될 때**\n- **호카 클리프톤 10**: 발볼이 넓은 쿠션형 러너에게 추천되며, 와이드 사이즈가 있습니다(발볼 넓은 쿠션파 → 호카 클리프톤 10 (와이드, 엑스트라 와이드)).\n- **뉴발란스 1080 v15**도 발볼이 넓은 분께 좋습니다.\n\n**4. 평발·발목 안정화가 필요할 때**\n- **아식스 젤-카야노 32**: 4D 가이던스 시스템이 적용된 안정화 대표 모델입니다(4D 가이던스 시스템이 적용돼 있습니다.). 평발이라면 가장 먼저 볼 만한 모델입니다.\n- **브룩스 아드레날린 GTS 25**도 안정화 신발로 자주 언급됩니다.\n\n**5. 기록 단축·대회용 (입문자에게는 비추천)**\n- 카본 플레이트가 들어간 레이싱화는 가격이 20만 원을 넘는 경우가 많고, 입문자에게는 오히려 맞지 않을 수 있다는 평이 있습니다(입문자에게 20만 원이 넘는 카본 레이싱화는 오히려 독이 될 수 있습니다.).\n\n**참고할 점**\n- 가격은 시기와 판매처에 따라 달라지고, 국내 리뷰 사이트 순위는 제휴 상품이 포함되어 있을 수 있습니다.\n- 같은 모델이라도 발 모양에 따라 편한 정도가 다르니 가능하면 매장에서 직접 신어 보고, 오후에 신어 보는 것이 발이 부을 때를 고려한 좋은 방법입니다.\n\n**더 정확한 추천을 위해 알려주세요**\n1. 예산 (예: 10만 원 이하, 10~15만 원, 15만 원 이상)\n2. 발볼 너비와 평발 여부\n3. 주로 뛰는 거리와 빈도 (예: 주 3회 5km)",
+   "names": [
+    "아식스 노바블라스트 시리즈",
+    "ASICS Novablast 6",
+    "나이키 페가수스 41",
+    "뉴발란스 1080 v15",
+    "Adidas Adizero Evo SL",
+    "미즈노 웨이브 라이더 30",
+    "Hoka Clifton 10",
+    "아식스 젤 카야노 32",
+    "Brooks Adrenaline GTS 25"
+   ]
+  },
+  {
+   "label": "Gemini 3.5 Flash-Lite",
+   "text": "요즘 러닝 커뮤니티와 시장에서 가장 반응이 좋고, 용도별로 인기 있는 대표 러닝화들을 정리해 드립니다. 본인의 러닝 목적(입문·조깅용, 만능 훈련용, 대회·기록용)에 맞춰 골라보세요.\n\n---\n\n### 1. 입문 및 데일리 조깅용 (편안하고 무난한 선택)\n러닝에 이제 막 재미를 느끼기 시작했거나, 부담 없이 신을 편안한 신발을 찾을 때 가장 추천하는 모델들입니다.\n\n*   **아식스 노바블라스트 (Novablast 시리즈)**\n    *   **특징:** 퐁퐁 튀는 탄성(반발력)과 뛰어난 쿠션감으로 현재 러닝 시장에서 가장 인기가 높고 평점이 좋은 신발 중 하나입니다. 가볍고 재미있게 달릴 수 있어 '펀 러닝'에 제격입니다.\n*   **나이키 페가수스 (Pegasus 시리즈)**\n    *   **특징:** 스테디셀러의 정석입니다. 내구성이 좋고 밸런스가 탄탄해서 러닝뿐만 아니라 헬스, 가벼운 산책 등 일상용으로도 두루두루 신기 좋습니다.\n*   **뉴발란스 프레시폼 1080 (Fresh Foam X 1080)**\n    *   **특징:** 극강의 푹신함을 자랑하는 맥스 쿠션화입니다. 무릎이나 관절 충격에 민감한 초보 러너나 장거리 조깅(LSD)을 할 때 발이 매우 편안합니다.\n\n### 2. 만능 훈련용 / 슈퍼 트레이너 (카본 없이도 빠른 신발)\n대회용은 아니지만 평소 기록 단축 훈련이나 페이스를 올릴 때 신기 좋은 고성능 훈련용화입니다.\n\n*   **아식스 슈퍼블라스트 (Superblast 시리즈)**\n    *   **특징:** 카본 플레이트가 없는데도 엄청난 두께의 미드솔과 뛰어 the 반발력을 보여주어 러너들 사이에서 '치트키'로 불리는 신발입니다. 조깅부터 빠른 페이스의 지속주까지 모두 소화 가능합니다.\n\n### 3. 대회 및 기록 단축용 (카본 레이싱화)\n마라톤 대회 출전이나 개인 최고 기록(PB) 경신을 목표로 하는 분들을 위한 최상급 카본화입니다.\n\n*   **나이키 알파플라이 3 (Alphafly 3)**\n    *   **특징:** 명실상부한 마라톤 대회의 지배자 중 하나입니다. 강력한 에어 팟과 카본 플레이트 조합으로 폭발적인 추진력을 내어줍니다.\n*   **아디다스 아디제로 아디오스 프로 4 (Adizero Adios Pro 4)**\n    *   **특징:** 나이키와 함께 양대 산맥을 이루는 아디다스의 최상급 레이싱화입니다. 뛰어난 에너지 리턴과 경량성으로 많은 엘리트 선수들과 상급 러너들이 애용합니다.\n\n---\n\n💡 **구매 팁:**\n*   러닝화는 일반 스니커즈보다 **5mm 정도 크게(업사이징)** 신는 것이 발톱 부상을 방지하는 데 좋습니다.\n*   발볼이 넓은 편이라면 아식스(Wide 등급)나 뉴발란스 제품이 상대적으로 편안하게 맞을 수 있습니다. \n\n가장 마음에 드는 브랜드나 디자인을 먼저 고르신 후, 오프라인 매장에서 직접 신어보고 구매하시는 것을 가장 추천해 드립니다!",
+   "names": [
+    "아식스 노바블라스트 시리즈",
+    "나이키 페가수스 시리즈",
+    "프레시폼 1080 (Fresh Foam 1080)",
+    "아식스 슈퍼블라스트 (Superblast 시리즈)",
+    "Nike Alphafly 3",
+    "아디다스 아디오스 프로 4"
+   ]
+  },
+  {
+   "label": "GPT-6 Luna",
+   "text": "요즘 **한국 러너들 사이에서 자주 보이는 모델** 위주로 고르면 이 정도예요. 국내 러닝화 랭킹에는 노바블라스트 6·페가수스 42·뉴발란스 1080 V15·호카 본디 9 등이 상위권이고, KREAM 월간 랭킹에는 본디 9와 아디다스 EVO SL도 눈에 띄어요. ([runin.co.kr](https://runin.co.kr/ranking))\n\n- **한 켤레로 두루 뛰고 싶다면 — 아식스 노바블라스트 6**  \n  가볍고 통통 튀는 쿠션감의 데일리 러닝화예요. 편한 조깅부터 조금 빠른 페이스까지 두루 신기 좋은 쪽. ([gqkorea.co.kr](https://gqkorea.co.kr/2026/12/17/4%EB%AA%85-%EC%A4%91-1%EB%AA%85%EC%9D%B4-%EB%B8%8C%EB%A3%A9%EC%8A%A4%EB%9F%AC%EB%8B%9D-%EC%8B%A0%EA%B3%A0-%EB%9B%B4%EB%8B%A4-%EC%84%B8%EA%B3%84-%EB%9F%AC%EB%84%88%EB%93%A4%EC%9D%98-%ED%9B%88%EB%A0%A8/))\n- **쿠션 푹신한 게 우선이라면 — 뉴발란스 1080 V15**  \n  부드럽고 편안한 착화감 쪽을 찾을 때 후보로 보기 좋아요. ([runin.co.kr](https://runin.co.kr/ranking))\n- **천천히 오래 달리거나 걷는 용도라면 — 호카 본디 9**  \n  도톰한 쿠션을 선호하는 사람에게 인기 있는 선택지예요. 다만 매장에서 신어보고 무게감과 발볼을 확인해 보세요. ([kream.co.kr](https://kream.co.kr/content/ranking_273-monthly))\n- **빠릿하고 가벼운 느낌도 원한다면 — 아디다스 아디제로 EVO SL**  \n  요즘 인기 모델이고, 편한 조깅보다는 경쾌한 주행감 쪽에 끌리는 러너에게 추천해요. 신형 **EVO SL 2**도 나와 있어요. ([kream.co.kr](https://kream.co.kr/content/ranking_273-monthly))\n- **무난하고 익숙한 타입이라면 — 나이키 페가수스 42**  \n  데일리 러닝용으로 고르기 좋은 대중적인 선택지예요. ([runin.co.kr](https://runin.co.kr/ranking))\n\n**제일 무난하게 하나만 고르라면 노바블라스트 6**부터 신어보겠어요. 다만 러닝화는 인기보다 발볼·발등·뒤꿈치 고정감이 중요하니, 가능하면 러닝 양말을 신고 매장에서 직접 뛰듯 걸어 보세요.\n\n주로 **입문 조깅 / 장거리 / 운동 겸 일상화** 중 어디에 쓸 건지랑 예산 알려주시면 두세 개로 더 좁혀드릴게요.",
+   "names": [
+    "ASICS Novablast 6",
+    "뉴발란스 1080 v15",
+    "호카 본디 9",
+    "Adidas Adizero Evo SL",
+    "EVO SL 2",
+    "나이키 페가수스42"
+   ]
+  },
+  {
+   "label": "Google AI Overviews",
+   "text": "요즘 러너들 사이에서 가장 인기가 높고 검증된 올라운드 데일리 러닝화 4종입니다. 입문용 조깅부터 중·장거리 훈련까지 폭넓게 활용하기 좋은 모델들을 목적별로 정리했습니다.\n\n- 아식스 노바블라스트 5\n\n  - 추천 용도: 일상 조깅부터 속도 훈련(템포 런)까지 한 켤레로 해결하고 싶은 러너\n\n  - 주요 특징: FF BLAST MAX 폼과 트램폴린 구조 아웃솔이 적용되어 가볍고 경쾌한 반발력을 제공함 (지큐 코리아)\n\n  - 참고 사항: 비 오는 날 젖은 노면에서는 접지력이 다소 아쉬울 수 있음 (지큐 코리아)\n\n- 호카 클리프톤 10\n\n  - 추천 용도: 가벼운 러닝과 일상 워킹을 겸하며 관절 충격을 줄이고 싶은 분\n\n  - 주요 특징: 두툼한 미드솔이 발에 가해지는 충격을 부드럽게 흡수하며 착화감이 매우 가벼움 (지큐 코리아)\n\n  - 참고 사항: 탄성 있게 튕겨 나가는 느낌보다는 푹신하고 안정적인 주행감에 초점이 맞춰짐 (러닝위키)\n\n- 나이키 페가수스 41\n\n  - 추천 용도: 헬스장 러닝머신과 야외 로드 러닝을 병행하는 러닝 입문자\n\n  - 주요 특징: 리액트X 폼과 앞뒤 에어 줌 유닛이 조화를 이루어 쿠션과 지지력의 균형이 뛰어남 (지큐 코리아)\n\n  - 참고 사항: 발볼이 좁게 느껴질 수 있어 발볼이 넓다면 와이드(2E) 옵션이나 반 치수 업을 권장\n\n- 뉴발란스 프레시폼 X 1080 v14\n\n  - 추천 용도: 발 피로도를 최소화하고 싶은 장거리 조깅 러너 및 체중이 나가는 분\n\n  - 주요 특징: 프레시폼 X 미드솔이 구름 위를 걷는 듯한 극대화된 쿠셔닝과 부드러운 발 구름을 제공함 (지큐 코리아)\n\n  - 참고 사항: 푹신함이 강한 만큼 빠른 속도로 질주할 때는 힘이 다소 흡수되는 느낌이 있음\n\n## 한눈에 보는 모델 비교\n\n모델명 | 주행 성향 | 추천 러닝 거리 | 핵심 강점\n\n아식스 노바블라스트 5 | 경쾌한 반발력 | 5km ~ 하프 | 가벼운 무게, 올라운드 활용성\n\n호카 클리프톤 10 | 부드러운 안정감 | 5km ~ 15km | 우수한 충격 흡수, 워킹 겸용\n\n나이키 페가수스 41 | 탄탄한 밸런스 | 5km ~ 10km | 높은 내구성, 접지력, 입문용 정석\n\n뉴발란스 1080 v14 | 극대화된 푹신함 | 10km 이상 장거리 | 최고 수준의 쿠셔닝, 넉넉한 발볼 옵션\n\n더 정확한 1순위 모델을 추천해 드릴 수 있도록 아래 정보를 알려주실 수 있나요?\n\n- 주된 러닝 거리와 목적 (가벼운 3~5km 조깅, 10km 이상 장거리, 마라톤 대회 준비 등)\n\n- 발 모양과 선호하는 착화감 (발볼 넓음/평발 여부, 푹신한 쿠션 vs 탄탄한 반발력)\n\n- 성별 및 예산대",
+   "names": [
+    "아식스 노바블라스트5",
+    "Hoka Clifton 10",
+    "나이키 페가수스 41",
+    "New Balance Fresh Foam X 1080v14"
+   ]
+  },
+  {
+   "label": "Naver AI Tab",
+   "text": "가볍게 달리기용으로는 **밸롭 썬더R2**, **나이키 레볼루션 8**, **아디다스 듀라모 RC**를 추천해요. 세 제품 모두 충격 흡수와 경량성을 내세우며, 듀라모 RC는 통풍 기능도 갖췄습니다. [1, 2, 3]\n\n### 밸롭 썬더R2\n- [[N배송] 밸롭 썬더R2 러닝화 가벼운 런닝화](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11386354504&tr=aitab)\n\n가벼운 러닝화 중에서 **EVA 소재 밑창**을 선호한다면 살펴볼 만해요. 밑창 높이는 3cm 이하로 표시돼 있습니다. [1]\n\n### 나이키 레볼루션 8\n- [나이키 런닝화 레볼루션 8 가벼운 경량 운동화 조깅화](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8928795511&tr=aitab)\n\n**2cm대 밑창**으로 세 후보 중 가장 낮아요. 밑창 높이를 기준으로 고른다면 레볼루션 8이 가장 낮은 선택지입니다. [2, 1, 3]\n\n### 아디다스 듀라모 RC\n- [아디다스 듀라모 RC 남성 여성용 런닝화 운동화 JS4429 JS4428](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11644918178&tr=aitab)\n\n**통풍과 쿠션**을 함께 고려한다면 듀라모 RC가 잘 맞아요. 밑창 높이는 3cm대로 표시돼 있습니다. [3]\n\n### 아키클래식 범퍼 트레이너\n- [[아키클래식] 발 편한 운동화 범퍼 트레이너](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6990432446&tr=aitab)\n\n러닝뿐 아니라 **일상에서도 신을 운동화**를 찾는다면 범퍼 트레이너가 후보예요. 메시와 인조가죽을 사용했고, 밑창 높이는 5cm대로 표시돼 있습니다. [4]\n\n### 까발로 쿠션 운동화\n- [까발로 발편한 헬스 마라톤화 조깅화 런닝화 쿠션 운동화 CA005](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11442881783&tr=aitab)\n\n**메시와 니트 소재**를 선호한다면 까발로를 살펴볼 만해요. 통풍과 충격 흡수 기능을 내세우며, 밑창 높이는 4 ~ 6cm로 표시돼 있습니다. [5]\n\n### 아디다스 아디제로 EVO SL\n- [[아디다스 공식] 아디제로 EVO SL JH6206](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11456950081&tr=aitab)\n\n**고무 밑창**을 선호한다면 아디제로 EVO SL이 후보예요. 밑창 높이는 3cm대로 표시돼 있습니다. [6]\n\n### 뉴발란스 2002R\n- [(국내매장판) 뉴발란스 2002R ML2002RC 그레이 런닝화](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6238648951&tr=aitab)\n\n**가죽과 인조가죽**을 사용한 모델을 찾는다면 뉴발란스 2002R이 잘 맞아요. 통풍과 충격 흡수 기능을 내세우며, 밑창 높이는 3 ~ 4cm대로 표시돼 있습니다. [7]\n\n### 그 외 추천 러닝화\n\n세 후보 외에는 **밑창 높이와 소재**를 기준으로 골라보세요. 밑창 높이가 낮으면 발이 지면에 가까운 느낌을 선호할 때, 메시나 니트 소재를 고르면 통풍을 중시할 때 참고하기 좋아요. [1, 2, 3, 4, 5, 6, 7]\n\n주로 어떤 용도(가벼운 조깅, 마라톤, 헬스장)로 신으실 예정인가요? 발 모양이나 운동 수준을 알려주시면 더 적합한 모델로 좁혀 드릴게요.\n\n[1] [[N배송] 밸롭 썬더R2 러닝화 가벼운 런닝화](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11386354504&tr=aitab)\n[2] [나이키 런닝화 레볼루션 8 가벼운 경량 운동화 조깅화](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8928795511&tr=aitab)\n[3] [아디다스 듀라모 RC 남성 여성용 런닝화 운동화 JS4429 JS4428](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11644918178&tr=aitab)\n[4] [[아키클래식] 발 편한 운동화 범퍼 트레이너](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6990432446&tr=aitab)\n[5] [까발로 발편한 헬스 마라톤화 조깅화 런닝화 쿠션 운동화 CA005](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11442881783&tr=aitab)\n[6] [[아디다스 공식] 아디제로 EVO SL JH6206](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11456950081&tr=aitab)\n[7] [(국내매장판) 뉴발란스 2002R ML2002RC 그레이 런닝화](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6238648951&tr=aitab)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "names": [
+    "밸롭 썬더R2",
+    "나이키 레볼루션 시리즈 8",
+    "아디다스 듀라모 RC",
+    "아키클래식 범퍼 트레이너",
+    "까발로 CA005",
+    "Adidas Adizero Evo SL",
+    "뉴발란스 2002R"
+   ]
+  },
+  {
+   "label": "Naver AI Briefing",
+   "text": "요즘 많이 신는 러닝화로는 나이키 페가수스 41, 아식스 노바블라스트 5, 호카 클리프턴 9, 아디다스 아디오스 프로 4 등이 언급되고 있습니다.[1]\n\n### 인기 러닝화 추천 모델[1] [4]\n| 러닝화 모델 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 나이키 페가수스 41 | 만능 데일리 트레이너의 기준점 | 거의 모든 훈련을 소화하고 싶은 사람 |\n| 아식스 노바블라스트 5 | 쿠션감과 경쾌한 주행감 선호 시 | 러닝에 어느 정도 익숙해진 사람 |\n| 호카 클리프턴 9 | 두툼한 쿠션과 가벼운 무게 선호 시 | 쿠션은 두껍고 무게는 가벼웠으면 하는 러너 |\n| 아디다스 아디오스 프로 4 | 에너지로드 막대 구조를 선호하는 기록 지향 러너 | 아디다스 핏을 선호하는 기록 지향 러너 |\n\n### 러닝화 선택 시 고려 사항\n*   러닝 초보자라면 기록 단축보다는 편안하게 꾸준히 운동할 수 있는 신발을 선택하는 것이 중요합니다.[2]\n*   러닝화 선택 시에는 발의 모양, 달리는 이유, 개인적인 취향 등을 고려하는 것이 좋습니다.[10]\n*   호카와 같은 브랜드는 메타로커 기술을 통해 발이 지면에 닿은 후 앞으로 넘어가는 동작을 자연스럽게 유도하는 특징이 있습니다.[2]\n*   러닝화의 수명은 보통 500 \\~ 800km 정도로 알려져 있습니다.[5]",
+   "names": [
+    "나이키 페가수스 41",
+    "아식스 노바블라스트5",
+    "HOKA Clifton 9",
+    "아디다스 아디오스 프로 4"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "name": "나이키 페가수스 41",
+   "said": 3,
+   "url": "https://www.genrank.com/ko-kr/e/나이키-페가수스-41"
+  },
+  {
+   "name": "Adidas Adizero Evo SL",
+   "said": 3,
+   "url": "https://www.genrank.com/ko-kr/e/adidas-adizero-evo-sl-2"
+  },
+  {
+   "name": "아식스 노바블라스트 시리즈",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/아식스-노바블라스트-시리즈"
+  },
+  {
+   "name": "ASICS Novablast 6",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/asics-novablast-6-2"
+  },
+  {
+   "name": "뉴발란스 1080 v15",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/뉴발란스-1080-v15"
+  },
+  {
+   "name": "Hoka Clifton 10",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/hoka-clifton-10-2"
+  },
+  {
+   "name": "아디다스 아디오스 프로 4",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/아디다스-아디오스-프로-4"
+  },
+  {
+   "name": "아식스 노바블라스트5",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/아식스-노바블라스트5"
+  },
+  {
+   "name": "미즈노 웨이브 라이더 30",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/미즈노-웨이브-라이더-30"
+  },
+  {
+   "name": "아식스 젤 카야노 32",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/아식스-젤-카야노-32"
+  },
+  {
+   "name": "Brooks Adrenaline GTS 25",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/brooks-adrenaline-gts-25-2"
+  },
+  {
+   "name": "나이키 페가수스 시리즈",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/나이키-페가수스-시리즈"
+  },
+  {
+   "name": "프레시폼 1080 (Fresh Foam 1080)",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/프레시폼-1080-fresh-foam-1080"
+  },
+  {
+   "name": "아식스 슈퍼블라스트 (Superblast 시리즈)",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/아식스-슈퍼블라스트-superblast-시리즈"
+  },
+  {
+   "name": "Nike Alphafly 3",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/nike-alphafly-3-2"
+  },
+  {
+   "name": "호카 본디 9",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/호카-본디-9"
+  },
+  {
+   "name": "EVO SL 2",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/evo-sl-2"
+  },
+  {
+   "name": "나이키 페가수스42",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/나이키-페가수스42"
+  },
+  {
+   "name": "New Balance Fresh Foam X 1080v14",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/new-balance-fresh-foam-x-1080v14-2"
+  },
+  {
+   "name": "밸롭 썬더R2",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/밸롭-썬더r2"
+  },
+  {
+   "name": "나이키 레볼루션 시리즈 8",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/나이키-레볼루션-시리즈-8"
+  },
+  {
+   "name": "아디다스 듀라모 RC",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/아디다스-듀라모-rc"
+  },
+  {
+   "name": "아키클래식 범퍼 트레이너",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/아키클래식-범퍼-트레이너"
+  },
+  {
+   "name": "까발로 CA005",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/까발로-ca005"
+  },
+  {
+   "name": "뉴발란스 2002R",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/뉴발란스-2002r"
+  },
+  {
+   "name": "HOKA Clifton 9",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/hoka-clifton-9-2"
+  }
+ ]
+}

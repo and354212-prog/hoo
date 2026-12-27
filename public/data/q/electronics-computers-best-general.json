@@ -1,0 +1,310 @@
+{
+ "sample": false,
+ "week": "2026-12-27",
+ "panel": 6,
+ "question": {
+  "slug": "electronics-computers-best-general",
+  "text": "대학생 노트북 추천해 줘",
+  "url": "https://www.genrank.com/ko-kr/q/electronics-computers-best-general",
+  "category": {
+   "key": "products-electronics-computers",
+   "name": "컴퓨터 및 노트북",
+   "url": "https://www.genrank.com/ko-kr/c/products-electronics-computers"
+  }
+ },
+ "answers": [
+  {
+   "label": "Claude Haiku 5.5",
+   "text": "2026년 기준으로 많이 언급되는 모델을 예산과 전공별로 정리했습니다. 가격은 수집 시점마다 달라서 구매 전에 최신가를 꼭 확인하세요.\n\n**전반적으로 무난한 선택**\n- **맥북 에어 13 (M5 / M4)**: 해외 리뷰에서 대부분의 학생에게 가장 무난한 노트북으로 꼽힙니다. 배터리가 하루 종일 가고 소음이 없으며, 교육용 가격은 999달러부터 시작합니다. 다만 수업 소프트웨어가 macOS에서 돌아가는지 먼저 확인해야 합니다.\n- **삼성 갤럭시북 시리즈**: 윈도우가 필요하면 좋은 선택입니다. 국내 AS망이 갖춰져 있어서 전국 삼성 서비스센터가 든든한 보험 역할을 합니다.\n- **LG 그램**: 가벼움이 최우선이라면 추천할 만합니다. 그램 14는 휴대성 위주로 많이 언급됩니다.\n\n**예산별 추천**\n- **60~80만 원대 (문서·과제·인강 위주)**: 레노버 아이디어패드 슬림 3(라이젠 5, 16GB, 512GB)이 가성비 모델로 자주 언급됩니다. 기계 설치가 부담스럽다면 베이직북14(69만 원대, 윈도우 탑재)도 후보입니다.\n- **100만 원대 (가성비 구간)**: 삼성 갤럭시북4(i5-1335U, 16GB)는 알루미늄 몸체, 국내 AS, 갤럭시 폰 연동이 강점이며 80만~100만 원 안쪽에서 윈도우 포함 구성을 노릴 수 있습니다. 인강용으로는 ASUS 비보북 S14 모델이 100만 원 초반대 예산에서 추천되었습니다.\n- **130만~230만 원대 (오래 쓰는 올라운더)**: 갤럭시 북4 15가 다나와 기준 130만 원대에서 대학생에게 필요한 스펙을 대부분 갖췄다는 평가가 있고, 가장 많은 사람에게 맞는 제품으로 LG 2026 그램 프로 16이 꼽히기도 합니다.\n\n**전공별 추천**\n- **문과·사회계열 (문서, 발표, 인강)**: 가벼운 노트북이면 충분합니다. 그램 14, 갤럭시북, 젠북 14 OLED가 무난합니다. 한 리뷰는 MacBook Neo가 휴대성, 성능, 디스플레이, 배터리의 균형이 좋아 예산형 최고 선택이라고 평가했습니다.\n- **공대·코딩**: 메모리와 CPU 성능이 중요합니다. 레노버 V15 G5(코어 i5-13420H, 16GB)는 H시리즈 CPU라 파이썬, VS Code, 가벼운 포토샵 작업이 여유롭습니다. 설계나 CAD 작업이 많으면 게이밍 계열의 독립 그래픽이 유리합니다. 엔지니어링 학생은 신뢰성과 소프트웨어 호환성 때문에 씽크패드 X1 Carbon을 고려해 볼 만합니다.\n- **디자인·영상 편집**: 맥북 프로(M4 Pro 이상)나 ASUS 젠북 S16처럼 고성능 OLED 모델이 적합합니다. 예산이 크다면 맥북 프로가 가장 안정적인 선택입니다.\n- **게이밍 겸용 기숙사생**: 레노버 LOQ 15(라이젠 7, RTX 5060, 144Hz)가 과제와 게임을 함께 하는 학생에게 언급됩니다.\n\n**구매 체크리스트**\n- **RAM은 16GB 이상**을 권장합니다. 크롬 탭을 많이 띄우거나 코딩을 한다면 8GB는 금방 부족해집니다.\n- **저장장치 용량**을 확인하세요. 일부 저가형 모델은 256GB만 들어 있습니다.\n- **무게와 배터리**: 캠퍼스를 자주 걷는다면 1.5kg 이하를 우선 보세요.\n- **교육 할인**: 애플 스토어나 삼성·LG 학생 할인을 적용하면 가격을 낮출 수 있습니다.\n- **수업 소프트웨어 호환성**: 전공에서 특정 윈도우 프로그램을 쓰는지 먼저 확인하세요.\n\n예산과 전공을 알려주시면 더 좁혀서 추천해 드릴게요.",
+   "names": [
+    "맥북 에어 13인치",
+    "삼성 갤럭시북 계열",
+    "LG 그램",
+    "LG 그램 14",
+    "레노버 아이디어패드 슬림3",
+    "베이직북14",
+    "삼성 갤럭시북4",
+    "ASUS 비보북 S 14",
+    "갤럭시 북4 15",
+    "LG 그램 프로 AI 2026",
+    "ASUS 젠북(Zenbook) 14 OLED",
+    "맥북 네오",
+    "레노버 V15 G5",
+    "Lenovo ThinkPad X1 Carbon",
+    "맥북 프로",
+    "ASUS 젠북 S16",
+    "Lenovo LOQ 15",
+    "애플스토어"
+   ]
+  },
+  {
+   "label": "Gemini 3.5 Flash-Lite",
+   "text": "대학생 노트북은 **전공, 예산, 휴대성(통학 여부)**에 따라 선택지가 완전히 달라집니다. 4년 동안 후회 없이 쓰기 위해 가장 추천받는 대표 모델들을 용도별·예산별로 정리해 드릴게요.\n\n---\n\n### 1. 가성비 & 문서·인강용 (예산 60~100만 원대)\n과제, 리포트, 웹서핑, 동영상 강의 위주로 사용하는 인문/상경계열 및 일반 대학생에게 추천합니다.\n\n*   **레노버 아이디어패드 슬림 3 (Slim 3)**\n    *   **특징:** 가격 대비 성능이 매우 뛰어난 대표적인 가성비 노트북입니다. \n    *   **스펙 팁:** 램(RAM)은 **최소 16GB** 구성으로 선택하는 것이 좋습니다. 확장성이 좋아 가성비 있게 오래 쓰기 좋습니다.\n*   **HP 옴니북 시리즈 또는 HP 자비스 AI 계열**\n    *   **특징:** 80~100만 원대 예산에서 깔끔한 디자인과 최신 인텔/라이젠 프로세서를 탑재해 안정적인 성능을 보여줍니다.\n\n---\n\n### 2. 가볍고 휴대하기 좋은 학생용 (예산 100~170만 원대)\n강의실 이동이 많고 카페나 도서관에 자주 들르는, **‘가벼운 무게와 긴 배터리’**가 최우선인 학생들에게 추천합니다.\n\n*   **LG 그램 (예: LG 그램 14 / 그램 AI)**\n    *   **특징:** 약 1.1kg 대의 압도적인 초경량 무게와 뛰어난 배터리 타임을 자랑합니다. 국내 대기업 제품이라 **A/S가 가장 편리**하다는 강력한 장점이 있습니다. 윈도우(Windows) 운영체제가 기본 포함된 모델을 사면 받자마자 바로 과제용으로 쓸 수 있어 편리합니다.\n*   **삼성 갤럭시북 (예: 갤럭시북6 계열)**\n    *   **특징:** 갤럭시 스마트폰, 갤럭시 탭 등 삼성 기기들과의 연동성이 매우 뛰어납니다. 마감 완성도가 높고 국내 A/S가 탄탄합니다.\n\n---\n\n### 3. 디자인·영상편집·앱 개발 전공자용 (맥북 라인업)\n디자인, 미디어, 혹은 애플 생태계(아이폰 등)를 주로 사용하는 학생들에게 적합합니다.\n\n*   **애플 맥북 에어 (M3 또는 M4 13형/15형)**\n    *   **특징:** 팬이 없는 무소음 설계이면서도 성능이 매우 뛰어나며, 한번 충전하면 배터리가 엄청 오래 갑니다. 디스플레이 색 정확도가 좋아 디자인 작업에 유리하고, 맥북 특유의 세련된 감성 덕분에 대학생들에게 인기가 높습니다.\n    *   *주의:* 일부 전공 프로그램(예: 특정 회계 프로그램, 관공서/학교 행정 사이트, 일부 공대 캐드 프로그램 등)은 윈도우만 지원하는 경우가 있으므로 본인 전공의 프로그램 호환성을 미리 확인해야 합니다.\n\n---\n\n### 4. 이공계·공대·게임용 (고성능 / 외장 그래픽 탑재)\n캐드(CAD), 3D 모델링, 시뮬레이션 프로그램을 돌려야 하거나, 고사양 게임을 즐기는 공대생 및 고성능 필요 학생용입니다.\n\n*   **레노버 LOQ 시리즈 또는 ASUS TUF 게이밍 시리즈**\n    *   **특징:** 외장 그래픽카드(NVIDIA RTX 시리즈)가 탑재되어 무거운 공학용 프로그램이나 영상 편집을 원활하게 소화합니다. \n    *   *단점:* 일반 울트라북에 비해 무게가 다소 무겁고(약 2kg 안팎) 어댑터가 클 수 있습니다.\n\n---\n\n### 💡 대학생 노트북 구매 전 체크리스트 요약\n1.  **RAM(메모리)은 무조건 16GB 이상:** 8GB는 문서 몇 개만 띄워도 버거울 수 있으므로, 다중 작업과 4년의 수명을 위해 16GB 이상을 고르세요.\n2.  **운영체제(OS) 포함 여부 확인:** 가격비교 사이트에서 최저가인 제품 중 상당수는 '프리도스(FreeDOS, 윈도우 미포함)' 제품인 경우가 많습니다. 직접 윈도우를 설치하기 번거롭다면 **'Win 11 포함'** 모델을 고르는 것이 편합니다.\n3.  **무게는 1.5kg 이하 추천:** 백팩에 넣고 매일 들고 다니려면 1.5kg을 넘어가는 순간 어깨가 상당히 아픕니다. 통학 거리가 길다면 무조건 가벼운 것이 최고입니다.",
+   "names": [
+    "레노버 아이디어패드 슬림3",
+    "HP 옴니북",
+    "HP 자비스 AI 계열",
+    "LG 그램",
+    "LG 그램 14",
+    "LG 그램 AI",
+    "삼성 갤럭시북 계열",
+    "Samsung Galaxy Book6 series",
+    "애플 맥북 에어 (M2 또는 M3 모델)",
+    "레노버 LOQ 시리즈",
+    "ASUS TUF 시리즈"
+   ]
+  },
+  {
+   "label": "GPT-6 Luna",
+   "text": "대학생이 **문서·강의·웹서핑·팀플** 위주로 쓴다면, 일단 **윈도우 노트북 14~16인치, RAM 16GB 이상, SSD 512GB 이상**을 기준으로 보세요. 예산과 전공을 모르는 상태에서 고르면:\n\n- **무난한 윈도우 선택: 삼성 New 갤럭시 북6** — 과제·강의 중심의 기본형으로 살펴볼 만해요. 14형이고 USB-A·HDMI 등 단자가 있어 주변기기 연결이 편한 편입니다. 출시 안내 가격은 134만 원이었고, 실제 판매가는 혜택에 따라 달라질 수 있어요. ([news.samsung.com](https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-new-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B6%816-%EA%B5%AD%EB%82%B4-%EC%B6%9C%EC%8B%9C?utm_source=openai))\n- **가벼운 통학용: LG 그램 AI 14** — 매일 들고 다니는 게 중요하면 후보로 보세요. 구매할 때 **RAM 16GB·SSD 512GB 구성인지** 모델 번호별로 확인하세요. ([lge.co.kr](https://www.lge.co.kr/kr/ebook/2026/january/best/catImage/622/202601_best_catalogue.pdf?utm_source=openai#page=53))\n- **아이폰·맥 사용, 전공 프로그램이 macOS 지원: MacBook Air 13 M5** — 기본 저장 용량이 512GB이고, 애플 발표 기준 최대 18시간 배터리 사용을 내세운 모델입니다. 다만 학교에서 쓰는 프로그램이 윈도우 전용이면 피하는 게 안전해요. ([apple.com](https://www.apple.com/kr/newsroom/2026/03/apple-introduces-the-new-macbook-air-with-m5/?utm_source=openai))\n- **영상편집·3D·게임이 많음: 외장 그래픽 탑재 모델** — 일반 노트북 대신 RTX 그래픽이 있는 제품을 보세요. 공대·디자인 전공이라도 필수 프로그램이 가벼우면 고성능 모델까지는 필요 없을 수 있으니, 학과 권장 사양부터 확인하는 게 좋아요. ([news.samsung.com](https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B6%816-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B6%816-%ED%94%84%EB%A1%9C-%EA%B5%AD%EB%82%B4-%EC%B6%9C?utm_source=openai))\n\n**한 줄 추천:** 특별한 전공 프로그램이나 맥 선호가 없다면, 윈도우 기본형 중 **16GB/512GB 구성**을 고르는 게 무난합니다. 예산·전공·매일 들고 다닐지 알려주면 후보를 2~3개로 좁혀 드릴게요.",
+   "names": [
+    "New 갤럭시 북6 14형",
+    "LG 그램 14",
+    "MacBook Air M5 13형"
+   ]
+  },
+  {
+   "label": "Google AI Overviews",
+   "text": "대학생 노트북은 전공 프로그램 호환성(윈도우 vs 맥), 통학 휴대성, 메모리(RAM) 16GB 이상 을 기준으로 고르면 4년 내내 무난하게 쓸 수 있어요.\n\n## 전공·용도별 추천 모델\n\n- LG 그램 AI 2026: 문서 작업·팀플·인강 위주 문과·경영 계열이나 매일 들고 다니는 휴대성 최우선 학생에게 잘 맞아요. 14·15인치 라인업에 약 1,290g 수준 무게와 Copilot+ PC·EXAONE 3.5 AI 기능을 갖췄어요.\n\n- 갤럭시 북6 프로 (NT940XJG-KL72S): 갤럭시 기기 연동과 배터리 효율을 중시하는 학생에게 적합해요. Samsung 갤럭시 캠퍼스 기준 14인치(35.6cm) Core Ultra X7·32GB·512GB 모델은 약 3,506,000원대로 안내되며, 코딩·멀티태스킹 여유가 큰 편이에요.\n\n- 갤럭시 북6 (NT760VJG-KD72G): 대화면(40.6cm)과 저장공간(1TB)을 한 번에 챙기고 싶은 윈도우 사용자에게 무난해요. Samsung 갤럭시 캠퍼스 기준 Core Ultra 7·32GB·1TB 구성이 약 3,031,000원대예요.\n\n- MacBook Air 13 (M4): 디자인·콘텐츠 감각이나 아이폰·아이패드 생태계 연동을 중시할 때 많이 꼽히는 선택지예요. 다만 전공 필수 윈도우·CAD 프로그램이 있다면 가상환경이나 별도 PC를 고려해야 해요.\n\n- HP Victus 15: 3D CAD·시뮬레이션·게임까지 같이 챙겨야 하는 공대·건축 계열 가성비 대안으로 자주 거론돼요. 2kg 안팎~2.25kg대 무게라 통학용보다는 기숙사·자취 책상 위주에 가까워요.\n\n## 구매 전 체크포인트\n\n- 메모리·저장공간: 브라우저 탭과 메신저, AI 도구를 같이 쓰려면 RAM 16GB 이상, 과제·사진·전공 파일 보관을 생각하면 SSD 512GB 이상이 편해요.\n\n- 화면·밝기: 분할 화면 과제나 카페·창가 사용이 잦다면 14인치 이상과 밝기 300니트급 이상을 눈여겨보세요.\n\n- 학생 할인: Apple 교육 할인 스토어, 삼성 갤럭시 캠퍼스, LG전자 아카데미 스토어 인증 혜택을 먼저 비교해 보세요. KB Think 대학생 노트북 가이드에서 전공별 권장 스펙과 할인 채널을 한눈에 볼 수 있어요.\n\n전공별 3D 작업·코딩·문서용 노트북 차이를 실제 사용 맥락으로 비교해 보려면 아래 영상을 참고해 보세요:\n\n더 딱 맞는 모델을 좁히려면 아래를 알려주세요:\n\n- 전공 및 필수 프로그램 (문서·코딩·CAD·영상 편집 여부)\n\n- 예산대와 윈도우/맥 선호\n\n- 통학 거리 및 휴대 비중 (매일 휴대 vs 기숙사·자취 고정)",
+   "names": [
+    "LG 그램 AI 2026",
+    "삼성 갤럭시북6 프로",
+    "갤럭시 북6",
+    "MacBook Air 13 (M4)",
+    "HP Victus 15",
+    "애플 교육 할인 스토어",
+    "삼성 갤럭시 캠퍼스 (갤캠스)",
+    "LG전자 아카데미"
+   ]
+  },
+  {
+   "label": "Naver AI Tab",
+   "text": "대학생용으로는 **맥북에어 13**을 추천해요. 1.23kg으로 휴대하기 좋고, M5 칩과 16GB 메모리를 갖춰 과제와 영상 편집에 활용하기 좋습니다. 윈도우가 필요하다면 **LG그램 16 올데이**가 가볍고, 게임이나 그래픽 작업도 고려한다면 **ASUS 비보북 16**이 적합해요. [1, 2, 3]\n\n### 예산별 추천 노트북 상세 비교\n\n| 예산대 | 추천 모델 | 화면 | 무게 | 메모리·저장공간 |\n|---|---|---|---|---|\n| 70만 원대 | 베이직스 베이직북14 | 14인치 | 1.4kg | 16GB · 512GB |\n| 150만 ~ 170만 원대 | ASUS 비보북 16 | 16인치 | 1.95kg | 16GB · 256GB |\n| 170만 원대 | LG그램 16 올데이 | 16인치 | 1.199kg | 16GB · 256GB |\n| 200만 원대 | 맥북에어 13 | 13.6인치 | 1.23kg | 16GB · 512GB |\n| 240만 원대 | LG그램 Pro AI 16 | 16인치 | 1.239kg | 16GB · 256GB |\n\n [4, 3, 2, 1, 5]\n\n표의 가격은 검색 결과에 표시된 판매가 기준입니다. **LG그램 16 올데이와 ASUS 비보북 16은 윈도우가 포함되지 않은 제품**이라, 구매 전 운영체제 포함 여부를 확인하는 편이 좋아요. [2, 3]\n\n### 저가형: 베이직스 베이직북14\n- [베이직스 노트북 베이직북14 16GB 512GB 사무용 업무용 가벼운 인강용 미니 대학생](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11341640636&tr=aitab)\n\n#### 주요 특징 및 적합 용도\n\n인텔 N95 프로세서와 16GB 메모리를 갖춰 **강의 자료를 열고 과제를 작성하는 용도**에 적합해요. 14인치 화면에 1.4kg이라 강의실에 들고 다니기 부담이 적습니다. [4]\n\n### 중가형: LG그램 16 올데이, ASUS 비보북 16\n\n#### LG그램 16 올데이\n- [LG그램 16 올데이 16ZD90RU-GX54K 사무용 대학생 인강용 가벼운 노트북](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9701659162&tr=aitab)\n\n#### 주요 특징 및 적합 용도\n\n16인치 화면을 쓰면서도 **1.2kg 미만**이라, 큰 화면으로 과제를 하면서도 자주 들고 다닐 때 유리해요. 화면 비율은 16대10이라 문서나 웹페이지를 볼 때 세로로 더 많은 내용을 담을 수 있습니다. [2]\n\n#### ASUS 비보북 16\n- [ASUS 비보북 40.6cm(16인치) 게이밍노트북 RTX5050 코어5 대학생 업무용 사무용 노트북](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10791890318&tr=aitab)\n\n#### 주요 특징 및 적합 용도\n\n**지포스 RTX5050 그래픽 카드**를 탑재해 게임이나 그래픽 작업에 활용하기 좋아요. 다만 무게가 1.95kg이라 매일 들고 다닌다면 LG그램 16 올데이보다 부담이 큽니다. [3, 2]\n\n### 고성능형: 맥북에어 13, LG그램 Pro AI 16\n\n#### 맥북에어 13\n- [애플 맥북에어 13 M5 CPU 10코어 GPU 8코어](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13197341199&tr=aitab)\n\n#### 주요 특징 및 적합 용도\n\n**M5 칩과 16GB 메모리**를 갖춰 과제뿐 아니라 영상 편집에도 활용하기 좋아요. 13.6인치 화면에 1.23kg이라 큰 화면보다 휴대성을 우선할 때 잘 맞습니다. [1]\n\n#### LG그램 Pro AI 16\n- [LG그램 Pro AI 16ZD90U-GX56K 16GB 256GB 노트북](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12966993761&tr=aitab)\n\n#### 주요 특징 및 적합 용도\n\n**16인치 화면과 1.239kg의 무게**를 함께 갖춰, 큰 화면으로 작업하면서도 휴대성을 챙기고 싶을 때 적합해요. 다만 이 모델은 **윈도우가 포함되지 않아** 구매 전 운영체제 설치 여부를 확인하는 편이 좋습니다. [5]\n\n주로 어떤 용도(필기, 영상 편집, 코딩)로 사용하실 예정인가요? 생각하시는 예산 범위도 알려주시면 그에 맞는 모델로 좁혀 볼게요.\n\n[1] [애플 맥북에어 13 M5 CPU 10코어 GPU 8코어](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13197341199&tr=aitab)\n[2] [LG그램 16 올데이 16ZD90RU-GX54K 사무용 대학생 인강용 가벼운 노트북](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9701659162&tr=aitab)\n[3] [ASUS 비보북 40.6cm(16인치) 게이밍노트북 RTX5050 코어5 대학생 업무용 사무용 노트북](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10791890318&tr=aitab)\n[4] [베이직스 노트북 베이직북14 16GB 512GB 사무용 업무용 가벼운 인강용 미니 대학생](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11341640636&tr=aitab)\n[5] [LG그램 Pro AI 16ZD90U-GX56K 16GB 256GB 노트북](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12966993761&tr=aitab)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+   "names": [
+    "맥북 에어 13인치",
+    "LG 그램 16 올데이",
+    "ASUS 비보북 16",
+    "베이직북14",
+    "LG그램 Pro AI 16"
+   ]
+  },
+  {
+   "label": "Naver AI Briefing",
+   "text": "대학생에게 적합한 노트북은 주된 사용 용도와 휴대성, 예산에 따라 추천 모델과 사양이 달라집니다.\n\n### 용도별 추천 노트북 및 사양[1] [4]\n\n| 용도 | 추천 모델/계열 | 권장 사양 | 주요 특징 |\n|---|---|---|---|\n| 일반 수업/문서 작업 | LG 그램, 삼성 갤럭시북, ASUS 젠북 | RAM 16GB, SSD 512GB, 1.4kg 이하 | 가벼운 무게와 긴 배터리, 휴대성 우수 |\n| 공학/영상/디자인 | 게이밍 노트북, 고성능 모델 | 외장 그래픽, RAM 32GB 이상 | 고사양 프로그램 구동에 유리, 성능 중시 |\n| 가성비/기본 학습 | 레노버 V15 G4, ASUS 비보북 | CPU i5/Ryzen 5급, RAM 16GB | 예산 부담이 적고 기본적인 작업에 적합 |\n\n### 노트북 선택 시 고려 사항\n\n*   휴대성이 중요하다면 LG 그램이나 삼성 갤럭시북처럼 가벼운 모델을 고려하는 것이 좋습니다.[1] [4]\n*   데이터 분석이나 고사양 작업을 한다면 RAM을 최소 16GB 이상, 예산이 허락한다면 32GB를 권장합니다.[4] [6]\n*   구매 시기적으로는 신학기 행사 기간인 1월 초부터 3월 중순이 제조사 할인 혜택을 받기 유리할 수 있습니다.[2]\n*   전공 프로그램이 윈도우 전용인지 확인하는 것이 중요하며, 국내 환경에서는 윈도우 호환성이 편할 수 있습니다.[4] [8]",
+   "names": [
+    "LG 그램",
+    "삼성 갤럭시북 계열",
+    "ASUS 젠북 시리즈",
+    "레노버 V15 G4",
+    "ASUS 비보북"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "name": "삼성 갤럭시북 계열",
+   "said": 3,
+   "url": "https://www.genrank.com/ko-kr/e/삼성-갤럭시북-계열"
+  },
+  {
+   "name": "LG 그램",
+   "said": 3,
+   "url": "https://www.genrank.com/ko-kr/e/lg-그램"
+  },
+  {
+   "name": "LG 그램 14",
+   "said": 3,
+   "url": "https://www.genrank.com/ko-kr/e/lg-그램-14"
+  },
+  {
+   "name": "맥북 에어 13인치",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/맥북-에어-13인치"
+  },
+  {
+   "name": "레노버 아이디어패드 슬림3",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/레노버-아이디어패드-슬림3"
+  },
+  {
+   "name": "베이직북14",
+   "said": 2,
+   "url": "https://www.genrank.com/ko-kr/e/베이직북14"
+  },
+  {
+   "name": "삼성 갤럭시북4",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/삼성-갤럭시북4"
+  },
+  {
+   "name": "ASUS 비보북 S 14",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/asus-비보북-s-14"
+  },
+  {
+   "name": "갤럭시 북4 15",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/갤럭시-북4-15"
+  },
+  {
+   "name": "LG 그램 프로 AI 2026",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/lg-그램-프로-ai-2026"
+  },
+  {
+   "name": "ASUS 젠북(Zenbook) 14 OLED",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/asus-젠북-zenbook-14-oled"
+  },
+  {
+   "name": "맥북 네오",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/맥북-네오"
+  },
+  {
+   "name": "레노버 V15 G5",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/레노버-v15-g5"
+  },
+  {
+   "name": "Lenovo ThinkPad X1 Carbon",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/lenovo-thinkpad-x1-carbon-2"
+  },
+  {
+   "name": "맥북 프로",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/맥북-프로"
+  },
+  {
+   "name": "ASUS 젠북 S16",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/asus-젠북-s16"
+  },
+  {
+   "name": "Lenovo LOQ 15",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/lenovo-loq-15-2"
+  },
+  {
+   "name": "애플스토어",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/애플스토어"
+  },
+  {
+   "name": "HP 옴니북",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/hp-옴니북"
+  },
+  {
+   "name": "HP 자비스 AI 계열",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/hp-자비스-ai-계열"
+  },
+  {
+   "name": "LG 그램 AI",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/lg-그램-ai"
+  },
+  {
+   "name": "Samsung Galaxy Book6 series",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/samsung-galaxy-book6-series"
+  },
+  {
+   "name": "애플 맥북 에어 (M2 또는 M3 모델)",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/애플-맥북-에어-m2-또는-m3-모델"
+  },
+  {
+   "name": "레노버 LOQ 시리즈",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/레노버-loq-시리즈"
+  },
+  {
+   "name": "ASUS TUF 시리즈",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/asus-tuf-시리즈"
+  },
+  {
+   "name": "New 갤럭시 북6 14형",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/new-갤럭시-북6-14형"
+  },
+  {
+   "name": "MacBook Air M5 13형",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/macbook-air-m5-13형"
+  },
+  {
+   "name": "LG 그램 AI 2026",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/lg-그램-ai-2026"
+  },
+  {
+   "name": "삼성 갤럭시북6 프로",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/삼성-갤럭시북6-프로"
+  },
+  {
+   "name": "갤럭시 북6",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/갤럭시-북6"
+  },
+  {
+   "name": "MacBook Air 13 (M4)",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/macbook-air-13-m4-2"
+  },
+  {
+   "name": "HP Victus 15",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/hp-victus-15"
+  },
+  {
+   "name": "애플 교육 할인 스토어",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/애플-교육-할인-스토어"
+  },
+  {
+   "name": "삼성 갤럭시 캠퍼스 (갤캠스)",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/삼성-갤럭시-캠퍼스-갤캠스"
+  },
+  {
+   "name": "LG전자 아카데미",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/lg전자-아카데미"
+  },
+  {
+   "name": "LG 그램 16 올데이",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/lg-그램-16-올데이"
+  },
+  {
+   "name": "ASUS 비보북 16",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/asus-비보북-16"
+  },
+  {
+   "name": "LG그램 Pro AI 16",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/lg그램-pro-ai-16"
+  },
+  {
+   "name": "ASUS 젠북 시리즈",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/asus-젠북-시리즈"
+  },
+  {
+   "name": "레노버 V15 G4",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/레노버-v15-g4"
+  },
+  {
+   "name": "ASUS 비보북",
+   "said": 1,
+   "url": "https://www.genrank.com/ko-kr/e/asus-비보북"
+  }
+ ]
+}
